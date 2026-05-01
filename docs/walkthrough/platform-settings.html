@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Platform Settings — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="platform-settings">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Admin — Platform</li><li class="breadcrumb-item active">Platform Settings</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Platform Settings</h1>
+      <p class="page-subtitle">Global configuration for the FinOps platform</p>
+      
+    </div>
+    
+  </div>
+</section><section class="identity-block">
+  <dl class="identity-grid">
+    <div><dt>Platform ID</dt><dd class="mono">plt-finops-prod-01</dd></div>
+    <div><dt>Version</dt><dd class="mono">v1.8.4</dd></div>
+    <div><dt>Deployment region</dt><dd>UAE-North (primary) · EU-West (DR)</dd></div>
+    <div><dt>Deployed</dt><dd>Apr 11, 2026</dd></div>
+  </dl>
+</section><nav class="tab-nav" role="tablist"><button class="tab-btn active" role="tab">General</button><button class="tab-btn " role="tab">Agents</button><button class="tab-btn " role="tab">Notifications</button><button class="tab-btn " role="tab">Security</button><button class="tab-btn " role="tab">Data governance</button><button class="tab-btn " role="tab">Feature flags</button></nav><div class="form-card">
+  <h2 class="form-section-title">General configuration</h2>
+  
+  <div class="form-grid"><div class="form-field form-field-wide">
+  <label class="field-label">Platform name <span class="required-mark">*</span></label>
+  <input type="text" value="FinOps Platform">
+  
+</div><div class="form-field form-field-wide">
+  <label class="field-label">Platform URL <span class="required-mark">*</span></label>
+  <input type="url" value="https://finops-platform.ae">
+  
+</div><div class="form-field">
+  <label class="field-label">Support email <span class="required-mark">*</span></label>
+  <input type="email" value="support@finops-platform.ae">
+  
+</div><div class="form-field">
+  <label class="field-label">Max tenants allowed <span class="required-mark">*</span></label>
+  <input type="number" value="50">
+  <p class="field-hint">Hard ceiling enforced by tenant onboarding.</p>
+</div><div class="form-field">
+  <label class="field-label">Default tenant tier </label>
+  <select><option >Starter</option><option selected>Professional</option><option >Enterprise</option></select>
+  
+</div><div class="form-field">
+  <label class="field-label">Default data residency </label>
+  <select><option selected>UAE</option><option >EU</option><option >US</option><option >APAC</option><option >Global</option></select>
+  
+</div></div>
+  
+</div><div class="form-card">
+  <h2 class="form-section-title">Agent defaults</h2>
+  <p class="form-section-desc">These apply globally. Individual agent settings override these defaults.</p>
+  <div class="form-grid"><div class="form-field">
+  <label class="field-label">Global autonomy ceiling <span class="required-mark">*</span></label>
+  <select><option >Observe</option><option selected>Propose</option><option >Apply with review</option><option >Apply autonomously</option></select>
+  <p class="field-hint">No agent may operate above this autonomy level.</p>
+</div><div class="form-field">
+  <label class="field-label">Default retry limit <span class="required-mark">*</span></label>
+  <input type="number" value="3">
+  
+</div><div class="form-field">
+  <label class="field-label">HITL approval SLA (hours) </label>
+  <input type="number" value="24">
+  <p class="field-hint">After SLA, action escalates to the tenant admin.</p>
+</div><div class="form-field">
+  <label class="field-label">Max concurrent agent executions </label>
+  <input type="number" value="50">
+  
+</div></div>
+  
+</div><div class="sticky-actions">
+  <span></span>
+  <div class="actions">
+    <button class="btn secondary">Cancel</button>
+    <button class="btn primary">Save changes</button>
+  </div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

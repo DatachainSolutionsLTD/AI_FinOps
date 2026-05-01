@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data Transfer & Network Optimizer — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="network-optimizer">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Data Transfer & Network</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Data Transfer & Network Optimizer</h1>
+      <p class="page-subtitle">Egress, inter-AZ, VPC peering, NAT, CloudFront — cost and routing analysis</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Daily<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-warning">
+  <div class="kpi-label">Network spend (30d)</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">412K</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>14.2%</span>
+  </div>
+  
+</div><div class="kpi-card status-neutral">
+  <div class="kpi-label">Egress (TB)</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">142</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>8.1%</span>
+  </div>
+  
+</div><div class="kpi-card status-danger">
+  <div class="kpi-label">NAT Gateway cost</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">94K</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>41%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Savings available</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">62K</span><span class="kpi-unit">AED/mo</span>
+    <span class="kpi-delta flat"><span class="arrow">→</span>VPC endpoints</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Network spend is up 14% month-over-month, driven almost entirely by NAT Gateway data processing charges (+AED 26K). Investigation shows 3 ECS services are calling S3 via public endpoint rather than VPC Gateway Endpoint — fix would save AED 18K/mo. Also, CloudFront → origin traffic is 40% higher than needed due to cache-miss rate of 18% on /api/products endpoint.</p>
+    
+    <div class="narrative-meta">
+      <span class="agent-name">Network Optimizer Agent</span> · <span class="generated-at">1 hr ago</span>
+    </div>
+  </div>
+</section><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Egress by destination</div>
+  </div>
+  <div class="ch-body"><div class="donut-wrap">
+      <svg viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Egress"><path d="M 110.0 22.0 A 88.0 88.0 0 1 1 62.12620494055956 183.83833521015148 L 80.31824706314693 155.7797678302939 A 54.56 54.56 0 1 0 110.0 55.44 Z" fill="var(--finops-brand-primary)"/><path d="M 62.12620494055956 183.83833521015148 A 88.0 88.0 0 0 1 24.59308410912608 88.79484218381793 L 57.04771214765817 96.85280215396712 A 54.56 54.56 0 0 0 80.31824706314693 155.7797678302939 Z" fill="var(--finops-brand-secondary)"/><path d="M 24.59308410912608 88.79484218381793 A 88.0 88.0 0 0 1 86.91065234350582 25.083087521992738 L 95.6846044529736 57.351514263635494 A 54.56 54.56 0 0 0 57.04771214765817 96.85280215396712 Z" fill="var(--finops-warning)"/><path d="M 86.91065234350582 25.083087521992738 A 88.0 88.0 0 0 1 109.99999999999999 22.0 L 109.99999999999999 55.44 A 54.56 54.56 0 0 0 95.6846044529736 57.351514263635494 Z" fill="var(--finops-brand-tertiary)"/></svg>
+      <div class="donut-legend"><div class="legend-item"><span class="dot" style="background:var(--finops-brand-primary)"></span>Internet <span class="val">59%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-secondary)"></span>Inter-region <span class="val">20%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-warning)"></span>Inter-AZ <span class="val">17%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-tertiary)"></span>VPN/DX <span class="val">4%</span></div></div>
+    </div></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">NAT Gateway daily cost — last 30 days</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="NAT">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="72.5" y2="72.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="125.0" y2="125.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="177.5" y2="177.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="230.0" y2="230.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,143.6310223266745 L 40.0,143.6310223266745 L 64.82758620689656,141.16333725029375 L 89.65517241379311,138.69565217391303 L 114.48275862068965,136.22796709753231 L 139.31034482758622,133.76028202115157 L 164.13793103448276,131.29259694477085 L 188.9655172413793,128.82491186839013 L 213.79310344827587,126.35722679200939 L 238.6206896551724,123.88954171562865 L 263.44827586206895,121.42185663924793 L 288.2758620689655,118.9541715628672 L 313.1034482758621,116.48648648648647 L 337.9310344827586,114.01880141010574 L 362.7586206896552,111.55111633372502 L 387.58620689655174,109.08343125734429 L 412.41379310344826,106.61574618096355 L 437.2413793103448,104.14806110458282 L 462.0689655172414,101.68037602820209 L 486.8965517241379,99.21269095182137 L 511.7241379310345,96.74500587544065 L 536.551724137931,94.27732079905991 L 561.3793103448276,67.1327849588719 L 586.2068965517242,64.66509988249118 L 611.0344827586207,62.19741480611043 L 635.8620689655172,59.72972972972971 L 660.6896551724138,57.262044653348966 L 685.5172413793103,54.79435957696825 L 710.3448275862069,52.32667450058753 L 735.1724137931035,49.85898942420678 L 760.0,47.391304347826065 L 760.0,230 L 40.0,230 Z" fill="var(--finops-danger)" fill-opacity="0.16"/>
+      <path d="M 40.0,143.6310223266745 L 40.0,143.6310223266745 L 64.82758620689656,141.16333725029375 L 89.65517241379311,138.69565217391303 L 114.48275862068965,136.22796709753231 L 139.31034482758622,133.76028202115157 L 164.13793103448276,131.29259694477085 L 188.9655172413793,128.82491186839013 L 213.79310344827587,126.35722679200939 L 238.6206896551724,123.88954171562865 L 263.44827586206895,121.42185663924793 L 288.2758620689655,118.9541715628672 L 313.1034482758621,116.48648648648647 L 337.9310344827586,114.01880141010574 L 362.7586206896552,111.55111633372502 L 387.58620689655174,109.08343125734429 L 412.41379310344826,106.61574618096355 L 437.2413793103448,104.14806110458282 L 462.0689655172414,101.68037602820209 L 486.8965517241379,99.21269095182137 L 511.7241379310345,96.74500587544065 L 536.551724137931,94.27732079905991 L 561.3793103448276,67.1327849588719 L 586.2068965517242,64.66509988249118 L 611.0344827586207,62.19741480611043 L 635.8620689655172,59.72972972972971 L 660.6896551724138,57.262044653348966 L 685.5172413793103,54.79435957696825 L 710.3448275862069,52.32667450058753 L 735.1724137931035,49.85898942420678 L 760.0,47.391304347826065" stroke="var(--finops-danger)" stroke-width="2" fill="none"/>
+      <text x="40.0" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D1</text><text x="164.13793103448276" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D6</text><text x="288.2758620689655" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D11</text><text x="412.41379310344826" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D16</text><text x="536.551724137931" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D21</text><text x="660.6896551724138" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D26</text>
+    </svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Issues</div>
+    <div class="shell-count">5 issues</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Issue</th><th>Region</th><th>Cause</th><th>Monthly cost</th><th>Action</th></tr></thead><tbody><tr><td>S3 public endpoint calls from ECS</td><td>us-east-1</td><td>NAT processing</td><td>AED 18,400/mo</td><td><span class="status-badge success">VPC endpoint</span></td></tr><tr><td>CloudFront cache miss on /api/products</td><td>global</td><td>Origin fetch</td><td>AED 8,200/mo</td><td><span class="status-badge warning">Tune TTL</span></td></tr><tr><td>Inter-AZ traffic — prod RDS → app</td><td>ap-south-1</td><td>AZ transfer</td><td>AED 14,600/mo</td><td><span class="status-badge warning">Co-locate</span></td></tr><tr><td>DynamoDB public endpoint from Lambda</td><td>eu-west-1</td><td>NAT processing</td><td>AED 6,100/mo</td><td><span class="status-badge success">VPC endpoint</span></td></tr><tr><td>Egress to on-prem (DX underutilized)</td><td>uaenorth</td><td>Internet egress</td><td>AED 12,400/mo</td><td><span class="status-badge info">Route via DX</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sustainability — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="sustainability">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Sustainability</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Sustainability</h1>
+      <p class="page-subtitle">Carbon footprint, energy efficiency, and green-region optimization</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-success">
+  <div class="kpi-label">CO₂e total (tonnes)</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">284</span><span class="kpi-unit">tCO₂e</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>6.2%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Carbon intensity</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">0.413</span><span class="kpi-unit">kgCO₂/AED</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>4.1%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">PUE weighted avg</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">1.34</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>0.02</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Green-region %</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">38</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>vs 24% last Q</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Carbon footprint is down 6.2% vs last quarter, largely from migrating 3 batch workloads to AWS eu-north-1 (Stockholm, 98% renewable). Remaining high-impact target: Azure uaenorth workloads account for 41% of emissions — potential to shift non-latency-sensitive loads to Sweden for an estimated 62tCO₂e annual reduction with AED 142K annual cost delta.</p>
+    <ul class="narrative-highlights"><li>Top emission source: Azure uaenorth (116 tCO₂e last 90d)</li><li>Moved batch-ETL to eu-north-1 on Mar 28 → saved 18 tCO₂e</li><li>Opportunity: 4 more workloads green-region-eligible</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Sustainability Agent</span> · <span class="generated-at">45 min ago</span>
+    </div>
+  </div>
+</section><div class="chart-card chart-card-full">
+  <div class="ch-header">
+    <div class="ch-title">CO₂e trend — last 12 months</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="CO2">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="72.5" y2="72.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="125.0" y2="125.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="177.5" y2="177.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="230.0" y2="230.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,55.10716472749539 L 40.0,55.10716472749539 L 105.45454545454545,57.67911818738514 L 170.9090909090909,60.25107164727493 L 236.36363636363637,47.391304347826065 L 301.8181818181818,65.39497856705447 L 367.27272727272725,67.96693202694425 L 432.72727272727275,70.53888548683403 L 498.1818181818182,73.11083894672379 L 563.6363636363636,60.25107164727493 L 629.0909090909091,78.25474586650336 L 694.5454545454545,80.82669932639311 L 760.0,83.3986527862829 L 760.0,230 L 40.0,230 Z" fill="#6b8e4e" fill-opacity="0.16"/>
+      <path d="M 40.0,55.10716472749539 L 40.0,55.10716472749539 L 105.45454545454545,57.67911818738514 L 170.9090909090909,60.25107164727493 L 236.36363636363637,47.391304347826065 L 301.8181818181818,65.39497856705447 L 367.27272727272725,67.96693202694425 L 432.72727272727275,70.53888548683403 L 498.1818181818182,73.11083894672379 L 563.6363636363636,60.25107164727493 L 629.0909090909091,78.25474586650336 L 694.5454545454545,80.82669932639311 L 760.0,83.3986527862829" stroke="#6b8e4e" stroke-width="2" fill="none"/>
+      <text x="40.0" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M1</text><text x="170.9090909090909" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M3</text><text x="301.8181818181818" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M5</text><text x="432.72727272727275" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M7</text><text x="563.6363636363636" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M9</text><text x="694.5454545454545" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M11</text>
+    </svg></div>
+</div><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Emissions by provider</div>
+  </div>
+  <div class="ch-body"><div class="donut-wrap">
+      <svg viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Provider emissions"><path d="M 110.0 22.0 A 88.0 88.0 0 0 1 110.0 198.0 L 110.0 164.56 A 54.56 54.56 0 0 0 110.0 55.44 Z" fill="var(--finops-brand-primary)"/><path d="M 110.0 198.0 A 88.0 88.0 0 0 1 62.12620494055954 36.16166478984853 L 80.31824706314691 64.2202321697061 A 54.56 54.56 0 0 0 110.0 164.56 Z" fill="var(--finops-brand-secondary)"/><path d="M 62.12620494055954 36.16166478984853 A 88.0 88.0 0 0 1 94.50597067594876 23.37474354840016 L 100.39370181908824 56.29234100000809 A 54.56 54.56 0 0 0 80.31824706314691 64.2202321697061 Z" fill="var(--finops-brand-tertiary)"/><path d="M 94.50597067594876 23.37474354840016 A 88.0 88.0 0 0 1 109.99999999999999 22.0 L 109.99999999999999 55.44 A 54.56 54.56 0 0 0 100.39370181908824 56.29234100000809 Z" fill="#7b8a7e"/></svg>
+      <div class="donut-legend"><div class="legend-item"><span class="dot" style="background:var(--finops-brand-primary)"></span>AWS <span class="val">50%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-secondary)"></span>Azure <span class="val">41%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-tertiary)"></span>GCP <span class="val">6%</span></div><div class="legend-item"><span class="dot" style="background:#7b8a7e"></span>OCI <span class="val">3%</span></div></div>
+    </div></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Emissions by region — top 5</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Region emissions"><rect x="120" y="25.7" width="556.5217391304349" height="26.599999999999998" fill="var(--finops-warning)" rx="3"/><text x="112" y="43.0" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">uaenorth</text><text x="682.5217391304349" y="43.0" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">116</text><rect x="120" y="63.699999999999996" width="307.04647676161926" height="26.599999999999998" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="81.0" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">ap-south-1</text><text x="433.04647676161926" y="81.0" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">64</text><rect x="120" y="101.7" width="230.28485757121445" height="26.599999999999998" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="119.0" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">us-east-1</text><text x="356.28485757121445" y="119.0" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">48</text><rect x="120" y="139.7" width="163.1184407796102" height="26.599999999999998" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="157.0" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">eu-west-1</text><text x="289.1184407796102" y="157.0" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">34</text><rect x="120" y="177.70000000000002" width="38.38080959520241" height="26.599999999999998" fill="var(--finops-success)" rx="3"/><text x="112" y="195.00000000000003" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">eu-north-1</text><text x="164.3808095952024" y="195.00000000000003" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">8</text></svg></div>
+</div></section>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benchmarking — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="benchmarking">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Quantify</li><li class="breadcrumb-item active">Benchmarking</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Benchmarking</h1>
+      <p class="page-subtitle">Compare tenant metrics against peer cohort (Logistics & Distribution, Enterprise tier, MEA region)</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-success">
+  <div class="kpi-label">Cost per shipment</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">4.82</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>vs 6.10 peer</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Tagging coverage</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">87.1</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>vs 72% peer</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Waste rate</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">8.4</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>vs 11.2% peer</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Commitment coverage</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">64</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>vs 78% peer</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Emarat Logistics outperforms peer cohort on 3 of 4 headline metrics. Opportunity: commitment coverage lags by 14 percentage points — the Rate Optimizer has queued AED 2.1M of Savings Plan purchases for Q2 review.</p>
+    <ul class="narrative-highlights"><li>You rank in the top quartile (p78) for cost-per-shipment efficiency</li><li>Tagging coverage is a competitive strength — p91 vs cohort</li><li>Commitment coverage gap = ~AED 580K/yr of avoidable on-demand spend</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Benchmarking Agent</span> · <span class="generated-at">1 hr ago</span>
+    </div>
+  </div>
+</section><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Cost per shipment — cohort distribution</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Cost percentile"><rect x="64.0" y="132.49060654857755" width="72.0" height="77.50939345142244" fill="var(--finops-brand-primary)" rx="3"/><text x="100.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">p10</text><rect x="184.0" y="122.29200214707461" width="72.0" height="87.70799785292539" fill="var(--finops-brand-primary)" rx="3"/><text x="220.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">p25</text><rect x="304.00000000000006" y="111.68545356951152" width="72.0" height="98.31454643048848" fill="var(--finops-success)" rx="3"/><text x="340.00000000000006" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Emarat</text><rect x="424.0" y="95.77563070316693" width="72.0" height="114.22436929683307" fill="var(--finops-brand-primary)" rx="3"/><text x="460.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">p50</text><rect x="544.0" y="71.29898013955983" width="72.0" height="138.70101986044017" fill="var(--finops-brand-primary)" rx="3"/><text x="580.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">p75</text><rect x="664.0" y="44.78260869565216" width="72.0" height="165.21739130434784" fill="var(--finops-brand-primary)" rx="3"/><text x="700.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">p90</text></svg></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Waste rate — peer comparison</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Waste"><rect x="76.0" y="107.19806763285023" width="108.0" height="102.80193236714977" fill="var(--finops-success)" rx="3"/><text x="130.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Emarat</text><rect x="256.0" y="72.93075684380031" width="108.0" height="137.0692431561997" fill="var(--finops-brand-primary)" rx="3"/><text x="310.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Peer avg</text><rect x="436.00000000000006" y="44.78260869565216" width="108.0" height="165.21739130434784" fill="var(--finops-brand-primary)" rx="3"/><text x="490.00000000000006" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Industry</text><rect x="616.0" y="147.58454106280192" width="108.0" height="62.41545893719807" fill="var(--finops-brand-primary)" rx="3"/><text x="670.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Best-in-class</text></svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Metrics</div>
+    <div class="shell-count">7 metrics</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Metric</th><th>Your value</th><th>Peer median</th><th>Percentile</th><th>Position</th></tr></thead><tbody><tr><td>Cost per shipment</td><td>AED 4.82</td><td>AED 6.10</td><td>p78</td><td><span class="status-badge success">Top quartile</span></td></tr><tr><td>Cost per GB stored</td><td>AED 0.042</td><td>AED 0.051</td><td>p65</td><td><span class="status-badge success">Above avg</span></td></tr><tr><td>Tagging coverage</td><td>87.1%</td><td>72.0%</td><td>p91</td><td><span class="status-badge success">Best-in-class</span></td></tr><tr><td>Forecast accuracy</td><td>94.2%</td><td>89.1%</td><td>p82</td><td><span class="status-badge success">Top quartile</span></td></tr><tr><td>Commitment coverage</td><td>64%</td><td>78%</td><td>p34</td><td><span class="status-badge warning">Below avg</span></td></tr><tr><td>Waste rate</td><td>8.4%</td><td>11.2%</td><td>p28</td><td><span class="status-badge success">Better</span></td></tr><tr><td>MTTR on cost anomalies</td><td>4.1 hrs</td><td>8.7 hrs</td><td>p88</td><td><span class="status-badge success">Top decile</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

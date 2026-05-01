@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Approvals Queue — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="approvals">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Coordinate</li><li class="breadcrumb-item active">Approvals</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Approvals Queue</h1>
+      <p class="page-subtitle">Agent actions pending human review before execution</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button><button class="btn primary">✓ Approve all safe</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-warning">
+          <div class="stat-label">Pending</div>
+          <div class="stat-value">34</div>
+          
+        </div><div class="stat-cell status-danger">
+          <div class="stat-label">High risk</div>
+          <div class="stat-value">4</div>
+          
+        </div><div class="stat-cell status-danger">
+          <div class="stat-label">SLA breach</div>
+          <div class="stat-value">2</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Approved 7d</div>
+          <div class="stat-value">86</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Rejected 7d</div>
+          <div class="stat-value">12</div>
+          <div class="stat-sub">14% reject rate</div>
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search by action, agent, or resource..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Risk<span class="filter-count">1</span></button><button class="filter-btn" type="button"><span class="icon">⚲</span>Agent</button><button class="filter-btn" type="button"><span class="icon">⚲</span>SLA</button></div>
+</div>
+<div class="active-chips" role="group" aria-label="Active filters"><span class="active-chip">Risk: High <span class="x">×</span></span></div><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Approvals</div>
+    <div class="shell-count">34 approvals</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Action</th><th>Proposed by</th><th>Impact</th><th>Risk</th><th>Pending</th><th>Approver</th><th>Status</th></tr></thead><tbody><tr><td>APR-2412</td><td>Delete 48 orphan EBS volumes</td><td>Storage Optimizer</td><td>AED 12,400/mo</td><td><span class="status-badge success">Low</span></td><td>2h</td><td>Fatima Saleh</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2411</td><td>Purchase 3yr Compute SP 2.1M</td><td>Rate Optimizer</td><td>AED 40,500/mo</td><td><span class="status-badge danger">High</span></td><td>18h</td><td>Omar Tariq</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2410</td><td>Decommission gpu-dev-01</td><td>GPU Optimizer</td><td>AED 18,700/mo</td><td><span class="status-badge success">Low</span></td><td>4h</td><td>Dr. Hassan Ali</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2409</td><td>Rightsize 12 EC2 m6i.4xl→2xl</td><td>Workload Optimizer</td><td>AED 168,000/yr</td><td><span class="status-badge warning">Med</span></td><td>8h</td><td>Yusuf Khan</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2408</td><td>Tier 680 TB S3 → Deep Archive</td><td>Storage Optimizer</td><td>AED 18,400/mo</td><td><span class="status-badge warning">Med</span></td><td>12h</td><td>Dr. Hassan Ali</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2407</td><td>Migrate events-pipeline to EB+λ</td><td>Architecture Advisor</td><td>AED 24,000/mo</td><td><span class="status-badge danger">High</span></td><td>26h (SLA breach)</td><td>Yusuf Khan</td><td><span class="status-badge danger">Escalated</span></td></tr><tr><td>APR-2406</td><td>Reduce Tableau to 150 seats</td><td>License Optimizer</td><td>AED 6,000/mo</td><td><span class="status-badge success">Low</span></td><td>3h</td><td>Layla Mansour</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2405</td><td>Delete 312 stale EBS snapshots</td><td>Storage Optimizer</td><td>AED 8,700/mo</td><td><span class="status-badge success">Low</span></td><td>6h</td><td>Fatima Saleh</td><td><span class="status-badge warning">Pending</span></td></tr><tr><td>APR-2404</td><td>Apply VPC endpoints (S3, DDB)</td><td>Network Optimizer</td><td>AED 24,500/mo</td><td><span class="status-badge warning">Med</span></td><td>30h (SLA breach)</td><td>Yusuf Khan</td><td><span class="status-badge danger">Escalated</span></td></tr><tr><td>APR-2403</td><td>Scale eks-dev-01 from 8→4 nodes</td><td>Container Optimizer</td><td>AED 9,100/mo</td><td><span class="status-badge success">Low</span></td><td>2h</td><td>Yusuf Khan</td><td><span class="status-badge warning">Pending</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tagging Hygiene — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="tagging-hygiene">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Manage</li><li class="breadcrumb-item active">Tagging Hygiene</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Tagging Hygiene</h1>
+      <p class="page-subtitle">Tag coverage, drift detection, and policy enforcement across all providers</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Daily<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-success">
+  <div class="kpi-label">Overall coverage</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">87.1</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>2.1pp</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Untagged resources</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">1,247</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>−184</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Untagged spend</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">284K</span><span class="kpi-unit">AED/mo</span>
+    
+  </div>
+  <div class="kpi-sub">can't allocate</div>
+</div><div class="kpi-card status-info">
+  <div class="kpi-label">Policy violations</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">38</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>−12</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Tag coverage is 87.1%, up 2.1pp this quarter — best-in-class relative to peer median of 72%. Critical gaps: 184 EKS pods missing cost_center tag (AED 94K/mo unallocable), 48 Azure resource groups missing environment tag. Recommended auto-tag policy for untagged EC2 instances based on account-default mapping ready for review.</p>
+    
+    <div class="narrative-meta">
+      <span class="agent-name">Tagging Hygiene Agent</span> · <span class="generated-at">1 hr ago</span>
+    </div>
+  </div>
+</section><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Coverage by tag key</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Keys"><rect x="120" y="24.07142857142857" width="544.6808510638298" height="19.0" fill="var(--finops-success)" rx="3"/><text x="112" y="37.57142857142857" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">cost_center</text><text x="670.6808510638298" y="37.57142857142857" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">92</text><rect x="120" y="51.21428571428571" width="556.5217391304349" height="19.0" fill="var(--finops-success)" rx="3"/><text x="112" y="64.71428571428571" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">environment</text><text x="682.5217391304349" y="64.71428571428571" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">94</text><rect x="120" y="78.35714285714286" width="449.95374653098986" height="19.0" fill="var(--finops-warning)" rx="3"/><text x="112" y="91.85714285714286" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">owner</text><text x="575.9537465309899" y="91.85714285714286" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">76</text><rect x="120" y="105.5" width="497.3172987974098" height="19.0" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="119.0" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">project</text><text x="623.3172987974099" y="119.0" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">84</text><rect x="120" y="132.64285714285717" width="402.59019426456985" height="19.0" fill="var(--finops-warning)" rx="3"/><text x="112" y="146.14285714285717" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">data_class</text><text x="528.5901942645698" y="146.14285714285717" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">68</text><rect x="120" y="159.7857142857143" width="520.9990749306198" height="19.0" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="173.2857142857143" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">app</text><text x="646.9990749306198" y="173.2857142857143" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">88</text><rect x="120" y="186.92857142857142" width="467.7150786308973" height="19.0" fill="var(--finops-brand-primary)" rx="3"/><text x="112" y="200.42857142857142" text-anchor="end" font-size="11" fill="var(--finops-text-secondary)">bu</text><text x="593.7150786308973" y="200.42857142857142" font-size="11" fill="var(--finops-text-tertiary)" font-variant-numeric="tabular-nums">79</text></svg></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Coverage trend — last 90 days</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Coverage">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="72.5" y2="72.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="125.0" y2="125.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="177.5" y2="177.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="230.0" y2="230.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,53.045472676505796 L 40.0,53.045472676505796 L 64.82758620689656,53.88312724371758 L 89.65517241379311,53.67371360191464 L 114.48275862068965,52.41723175109692 L 139.31034482758622,53.254886318308735 L 164.13793103448276,53.045472676505796 L 188.9655172413793,51.788990825688074 L 213.79310344827587,52.62664539289989 L 238.6206896551724,52.41723175109692 L 263.44827586206895,51.16074990027923 L 288.2758620689655,51.998404467491014 L 313.1034482758621,51.788990825688074 L 337.9310344827586,50.53250897487035 L 362.7586206896552,51.37016354208217 L 387.58620689655174,51.16074990027923 L 412.41379310344826,49.90426804946151 L 437.2413793103448,50.74192261667332 L 462.0689655172414,50.53250897487035 L 486.8965517241379,49.27602712405266 L 511.7241379310345,50.113681691264475 L 536.551724137931,49.90426804946151 L 561.3793103448276,48.647786198643786 L 586.2068965517242,49.4854407658556 L 611.0344827586207,49.27602712405266 L 635.8620689655172,48.01954527323494 L 660.6896551724138,48.857199840446754 L 685.5172413793103,48.647786198643786 L 710.3448275862069,47.39130434782609 L 735.1724137931035,48.22895891503791 L 760.0,48.01954527323494 L 760.0,230 L 40.0,230 Z" fill="var(--finops-success)" fill-opacity="0.16"/>
+      <path d="M 40.0,53.045472676505796 L 40.0,53.045472676505796 L 64.82758620689656,53.88312724371758 L 89.65517241379311,53.67371360191464 L 114.48275862068965,52.41723175109692 L 139.31034482758622,53.254886318308735 L 164.13793103448276,53.045472676505796 L 188.9655172413793,51.788990825688074 L 213.79310344827587,52.62664539289989 L 238.6206896551724,52.41723175109692 L 263.44827586206895,51.16074990027923 L 288.2758620689655,51.998404467491014 L 313.1034482758621,51.788990825688074 L 337.9310344827586,50.53250897487035 L 362.7586206896552,51.37016354208217 L 387.58620689655174,51.16074990027923 L 412.41379310344826,49.90426804946151 L 437.2413793103448,50.74192261667332 L 462.0689655172414,50.53250897487035 L 486.8965517241379,49.27602712405266 L 511.7241379310345,50.113681691264475 L 536.551724137931,49.90426804946151 L 561.3793103448276,48.647786198643786 L 586.2068965517242,49.4854407658556 L 611.0344827586207,49.27602712405266 L 635.8620689655172,48.01954527323494 L 660.6896551724138,48.857199840446754 L 685.5172413793103,48.647786198643786 L 710.3448275862069,47.39130434782609 L 735.1724137931035,48.22895891503791 L 760.0,48.01954527323494" stroke="var(--finops-success)" stroke-width="2" fill="none"/>
+      <text x="40.0" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D1</text><text x="164.13793103448276" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D16</text><text x="288.2758620689655" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D31</text><text x="412.41379310344826" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D46</text><text x="536.551724137931" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D61</text><text x="660.6896551724138" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">D76</text>
+    </svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Resource types</div>
+    <div class="shell-count">7 resource types</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Resource type</th><th>Total</th><th>Tagged</th><th>Coverage</th><th>Untagged spend</th><th>Status</th></tr></thead><tbody><tr><td>EC2 instances</td><td>2,847</td><td>2,698</td><td>94.8%</td><td>AED 42K/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>EKS pods</td><td>8,412</td><td>7,184</td><td>85.4%</td><td>AED 94K/mo</td><td><span class="status-badge warning">Gap</span></td></tr><tr><td>RDS instances</td><td>148</td><td>142</td><td>95.9%</td><td>AED 8K/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>S3 buckets</td><td>412</td><td>348</td><td>84.5%</td><td>AED 24K/mo</td><td><span class="status-badge warning">Gap</span></td></tr><tr><td>Azure VMs</td><td>684</td><td>612</td><td>89.5%</td><td>AED 18K/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Azure RGs</td><td>248</td><td>200</td><td>80.6%</td><td>AED 36K/mo</td><td><span class="status-badge warning">Gap</span></td></tr><tr><td>Lambda functions</td><td>1,284</td><td>1,182</td><td>92.1%</td><td>AED 12K/mo</td><td><span class="status-badge success">Healthy</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

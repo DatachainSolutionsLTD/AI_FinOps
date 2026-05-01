@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Configuration — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="agent-config">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Admin — Platform</li><li class="breadcrumb-item active">Agent Configuration</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Agent Configuration</h1>
+      <p class="page-subtitle">Configure autonomy, thresholds, and schedules for each agent</p>
+      <div class="header-meta"><span class="meta-chip success"><span>●</span> 32 agents online</span>
+  <span class="meta-chip info"><span>●</span> 14 executing</span>
+  <span class="meta-text">Last config change: Apr 13 09:22 by Imran Khalid</span></div>
+    </div>
+    
+  </div>
+</section><nav class="tab-nav" role="tablist"><button class="tab-btn active" role="tab">Agent fleet</button><button class="tab-btn " role="tab">Ingestion</button><button class="tab-btn " role="tab">Optimizers</button><button class="tab-btn " role="tab">Governance</button><button class="tab-btn " role="tab">Coordinate</button><button class="tab-btn " role="tab">Thresholds</button></nav><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-neutral">
+          <div class="stat-label">Total agents</div>
+          <div class="stat-value">32</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Online</div>
+          <div class="stat-value">32 / 32</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Executing now</div>
+          <div class="stat-value">14</div>
+          
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Errors (24h)</div>
+          <div class="stat-value">6</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Autonomy > Propose</div>
+          <div class="stat-value">22 / 32</div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search agents..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Domain</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Autonomy</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Agents</div>
+    <div class="shell-count">26 agents</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Code</th><th>Agent name</th><th>Domain</th><th>Autonomy</th><th>Schedule</th><th>Health</th><th>Status</th></tr></thead><tbody><tr><td>A01</td><td>Data Ingestion Agent</td><td>Ingest</td><td>Apply autonomously</td><td>Every 1h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A02</td><td>Cost Normalization Agent</td><td>Ingest</td><td>Apply autonomously</td><td>Every 1h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A03</td><td>Allocation Agent</td><td>Manage</td><td>Apply autonomously</td><td>Every 6h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A04</td><td>Reporting Agent</td><td>Understand</td><td>Apply autonomously</td><td>Scheduled</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A05</td><td>Anomaly Detection Agent</td><td>Understand</td><td>Propose</td><td>Every 15m</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A06</td><td>Forecasting Agent</td><td>Quantify</td><td>Apply autonomously</td><td>Hourly</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A07</td><td>Budget Guardian</td><td>Quantify</td><td>Propose</td><td>Every 10m</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A08</td><td>Benchmarking Agent</td><td>Quantify</td><td>Apply autonomously</td><td>Daily</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A09</td><td>Unit Economics Agent</td><td>Quantify</td><td>Apply autonomously</td><td>Daily</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A11</td><td>Workload Optimizer</td><td>Optimize</td><td>Propose</td><td>Every 4h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A12</td><td>Rate Optimizer</td><td>Optimize</td><td>Apply with review</td><td>Daily</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A13</td><td>Architecture Advisor</td><td>Optimize</td><td>Propose</td><td>Weekly</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A14</td><td>Sustainability Agent</td><td>Optimize</td><td>Propose</td><td>Daily</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A15</td><td>License & SaaS</td><td>Optimize</td><td>Propose</td><td>Daily</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A16</td><td>GPU Optimizer</td><td>Optimize</td><td>Propose</td><td>Every 2h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A17</td><td>Container/Serverless Opt</td><td>Optimize</td><td>Propose</td><td>Every 2h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A18</td><td>Network Optimizer</td><td>Optimize</td><td>Propose</td><td>Every 4h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A19</td><td>Storage Optimizer</td><td>Optimize</td><td>Propose</td><td>Every 6h</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A20</td><td>Governance Agent</td><td>Manage</td><td>Apply with review</td><td>Every 15m</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A21</td><td>Assessment Agent</td><td>Manage</td><td>Observe</td><td>Quarterly</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A22</td><td>Chargeback Agent</td><td>Manage</td><td>Apply autonomously</td><td>Monthly</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A24</td><td>Tagging Hygiene</td><td>Manage</td><td>Apply with review</td><td>Every 30m</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A27</td><td>Orchestrator Agent</td><td>Coordinate</td><td>Apply autonomously</td><td>Realtime</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A28</td><td>Conflict Resolution</td><td>Coordinate</td><td>Apply with review</td><td>Realtime</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A29</td><td>Explainability Agent</td><td>Coordinate</td><td>Apply autonomously</td><td>Realtime</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr><tr><td>A30</td><td>Human-in-the-Loop</td><td>Coordinate</td><td>Apply autonomously</td><td>Realtime</td><td>Healthy</td><td><span class="status-badge success">Online</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

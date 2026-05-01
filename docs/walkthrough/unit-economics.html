@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit Economics — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="unit-economics">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Quantify</li><li class="breadcrumb-item active">Unit Economics</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Unit Economics</h1>
+      <p class="page-subtitle">Cloud cost mapped to business KPIs — shipment, customer, SKU, facility</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-success">
+  <div class="kpi-label">Cost per shipment</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">4.82</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>3.1%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Cost per active customer</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">18.60</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>1.8%</span>
+  </div>
+  
+</div><div class="kpi-card status-neutral">
+  <div class="kpi-label">Cost per SKU stored</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">0.14</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>0.4%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Cost per facility</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">81,400</span><span class="kpi-unit">AED/mo</span>
+    <span class="kpi-delta good"><span class="arrow">↓</span>2.1%</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Unit economics are improving across all 4 tracked KPIs. Cost-per-shipment is down to AED 4.82 from 4.97 last quarter, driven by tier-2 warehouse rightsizing (saved AED 82K) and CDN contract renegotiation. Facility cost-per-ton-handled declined 4.4% — Abu Dhabi North DC remains the outlier at AED 112K/mo.</p>
+    <ul class="narrative-highlights"><li>67M shipments processed last 90d — AED 322M cloud cost = AED 4.82/shipment</li><li>Facility AUH-N is 37% above fleet median — investigate tagging + workload drift</li><li>New customer cohort (Q1 2026) has 28% lower cost-per-customer than legacy</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Unit Economics Agent</span> · <span class="generated-at">32 min ago</span>
+    </div>
+  </div>
+</section><div class="chart-card chart-card-full">
+  <div class="ch-header">
+    <div class="ch-title">Cost per shipment — 12 month trend</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="CPS trend">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="72.5" y2="72.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="125.0" y2="125.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="177.5" y2="177.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="230.0" y2="230.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,47.391304347826065 L 40.0,47.391304347826065 L 105.45454545454545,50.00000000000003 L 170.9090909090909,52.60869565217391 L 236.36363636363637,55.217391304347814 L 301.8181818181818,57.82608695652172 L 367.27272727272725,53.913043478260846 L 432.72727272727275,63.04347826086959 L 498.1818181818182,65.6521739130435 L 563.6363636363636,68.2608695652174 L 629.0909090909091,64.3478260869565 L 694.5454545454545,73.47826086956522 L 760.0,76.08695652173913 L 760.0,230 L 40.0,230 Z" fill="var(--finops-success)" fill-opacity="0.16"/>
+      <path d="M 40.0,47.391304347826065 L 40.0,47.391304347826065 L 105.45454545454545,50.00000000000003 L 170.9090909090909,52.60869565217391 L 236.36363636363637,55.217391304347814 L 301.8181818181818,57.82608695652172 L 367.27272727272725,53.913043478260846 L 432.72727272727275,63.04347826086959 L 498.1818181818182,65.6521739130435 L 563.6363636363636,68.2608695652174 L 629.0909090909091,64.3478260869565 L 694.5454545454545,73.47826086956522 L 760.0,76.08695652173913" stroke="var(--finops-success)" stroke-width="2" fill="none"/>
+      <text x="40.0" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M1</text><text x="170.9090909090909" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M3</text><text x="301.8181818181818" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M5</text><text x="432.72727272727275" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M7</text><text x="563.6363636363636" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M9</text><text x="694.5454545454545" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">M11</text>
+    </svg></div>
+</div><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Cost per facility — top 10</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Facilities"><rect x="54.4" y="124.15751199133528" width="43.199999999999996" height="85.84248800866472" fill="var(--finops-brand-primary)" rx="3"/><text x="76.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">DXB-01</text><rect x="126.4" y="118.7188612099644" width="43.199999999999996" height="91.2811387900356" fill="var(--finops-brand-primary)" rx="3"/><text x="148.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">AUH-S</text><rect x="198.40000000000003" y="113.28021042859352" width="43.199999999999996" height="96.71978957140648" fill="var(--finops-brand-primary)" rx="3"/><text x="220.00000000000003" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">SHJ-01</text><rect x="270.4" y="105.34272009902521" width="43.199999999999996" height="104.65727990097479" fill="var(--finops-brand-primary)" rx="3"/><text x="292.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">DXB-02</text><rect x="342.4" y="99.90406931765433" width="43.199999999999996" height="110.09593068234567" fill="var(--finops-brand-primary)" rx="3"/><text x="364.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">RAK-01</text><rect x="414.4" y="93.28949404301407" width="43.199999999999996" height="116.71050595698593" fill="var(--finops-brand-primary)" rx="3"/><text x="436.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">DXB-03</text><rect x="486.4" y="88.58579606993655" width="43.199999999999996" height="121.41420393006345" fill="var(--finops-brand-primary)" rx="3"/><text x="508.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">AUH-C</text><rect x="558.4" y="80.50131517870958" width="43.199999999999996" height="129.49868482129042" fill="var(--finops-brand-primary)" rx="3"/><text x="580.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">FUJ-01</text><rect x="630.3999999999999" y="44.78260869565216" width="43.199999999999996" height="165.21739130434784" fill="var(--finops-danger)" rx="3"/><text x="651.9999999999999" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">AUH-N</text><rect x="702.3999999999999" y="70.79993810923719" width="43.199999999999996" height="139.2000618907628" fill="var(--finops-brand-primary)" rx="3"/><text x="723.9999999999999" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">UAQ-01</text></svg></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Cost per active customer — by cohort</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Cohort CPC"><rect x="68.8" y="44.78260869565216" width="86.39999999999999" height="165.21739130434784" fill="var(--finops-brand-primary)" rx="3"/><text x="112.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Q1-25</text><rect x="212.8" y="54.37111801242233" width="86.39999999999999" height="155.62888198757767" fill="var(--finops-brand-primary)" rx="3"/><text x="256.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Q2-25</text><rect x="356.80000000000007" y="60.27173913043478" width="86.39999999999999" height="149.72826086956522" fill="var(--finops-brand-primary)" rx="3"/><text x="400.00000000000006" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Q3-25</text><rect x="500.8" y="68.38509316770185" width="86.39999999999999" height="141.61490683229815" fill="var(--finops-brand-primary)" rx="3"/><text x="544.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Q4-25</text><rect x="644.8" y="93.46273291925465" width="86.39999999999999" height="116.53726708074535" fill="var(--finops-success)" rx="3"/><text x="688.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Q1-26</text></svg></div>
+</div></section>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

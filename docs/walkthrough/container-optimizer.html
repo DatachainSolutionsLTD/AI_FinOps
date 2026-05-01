@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Container & Serverless Optimizer — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="container-optimizer">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Container & Serverless</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Container & Serverless Optimizer</h1>
+      <p class="page-subtitle">K8s cluster rightsizing, Lambda concurrency, Fargate vs EC2, bin-packing</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Daily<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-info">
+  <div class="kpi-label">Cluster count</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">7</span>
+    
+  </div>
+  <div class="kpi-sub">3 EKS, 2 AKS, 2 GKE</div>
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">CPU pack ratio</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">47</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>14pp</span>
+  </div>
+  
+</div><div class="kpi-card status-info">
+  <div class="kpi-label">Memory pack ratio</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">62</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>6pp</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Rightsize savings</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">194K</span><span class="kpi-unit">AED/mo</span>
+    <span class="kpi-delta flat"><span class="arrow">→</span>24 recommendations</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Across 7 Kubernetes clusters, CPU pack ratio is 47% — below the 70% healthy target. EKS prod-01 is the worst offender at 32%, with 22 over-provisioned deployments. Moving 3 Lambda workloads (image-resize, pdf-gen, email-sender) to Fargate Spot would save AED 38K/mo given their steady-state traffic pattern.</p>
+    
+    <div class="narrative-meta">
+      <span class="agent-name">Container Optimizer Agent</span> · <span class="generated-at">28 min ago</span>
+    </div>
+  </div>
+</section><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Pack ratio by cluster</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Pack"><rect x="60.57142857142857" y="135.53582363747702" width="61.714285714285715" height="74.46417636252298" fill="var(--finops-danger)" rx="3"/><text x="91.42857142857143" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">eks-prod-01</text><rect x="163.42857142857144" y="84.34170238824248" width="61.714285714285715" height="125.65829761175752" fill="var(--finops-brand-primary)" rx="3"/><text x="194.2857142857143" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">eks-prod-02</text><rect x="266.28571428571433" y="68.0526638089406" width="61.714285714285715" height="141.9473361910594" fill="var(--finops-brand-primary)" rx="3"/><text x="297.14285714285717" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">aks-prod-01</text><rect x="369.14285714285717" y="98.30373545621555" width="61.714285714285715" height="111.69626454378445" fill="var(--finops-brand-primary)" rx="3"/><text x="400.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">aks-prod-02</text><rect x="472.0" y="44.78260869565216" width="61.714285714285715" height="165.21739130434784" fill="var(--finops-success)" rx="3"/><text x="502.85714285714283" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">gke-ml-01</text><rect x="574.8571428571429" y="51.76362522963868" width="61.714285714285715" height="158.23637477036132" fill="var(--finops-brand-primary)" rx="3"/><text x="605.7142857142858" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">gke-ml-02</text><rect x="677.7142857142857" y="165.78689528475198" width="61.714285714285715" height="44.213104715248015" fill="var(--finops-danger)" rx="3"/><text x="708.5714285714286" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">eks-dev-01</text></svg></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Lambda vs Fargate — cost crossover</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Lambda cost">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="72.5" y2="72.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="125.0" y2="125.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="177.5" y2="177.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="230.0" y2="230.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,172.93478260869566 L 40.0,172.93478260869566 L 105.45454545454545,161.52173913043478 L 170.9090909090909,150.1086956521739 L 236.36363636363637,138.69565217391303 L 301.8181818181818,127.28260869565217 L 367.27272727272725,115.8695652173913 L 432.72727272727275,104.45652173913042 L 498.1818181818182,93.04347826086956 L 563.6363636363636,81.63043478260869 L 629.0909090909091,70.21739130434781 L 694.5454545454545,58.80434782608694 L 760.0,47.391304347826065 L 760.0,230 L 40.0,230 Z" fill="var(--finops-brand-secondary)" fill-opacity="0.16"/>
+      <path d="M 40.0,172.93478260869566 L 40.0,172.93478260869566 L 105.45454545454545,161.52173913043478 L 170.9090909090909,150.1086956521739 L 236.36363636363637,138.69565217391303 L 301.8181818181818,127.28260869565217 L 367.27272727272725,115.8695652173913 L 432.72727272727275,104.45652173913042 L 498.1818181818182,93.04347826086956 L 563.6363636363636,81.63043478260869 L 629.0909090909091,70.21739130434781 L 694.5454545454545,58.80434782608694 L 760.0,47.391304347826065" stroke="var(--finops-brand-secondary)" stroke-width="2" fill="none"/>
+      <text x="40.0" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 1</text><text x="170.9090909090909" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 3</text><text x="301.8181818181818" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 5</text><text x="432.72727272727275" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 7</text><text x="563.6363636363636" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 9</text><text x="694.5454545454545" y="250" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Invoc/s 11</text>
+    </svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Clusters</div>
+    <div class="shell-count">7 clusters</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Cluster</th><th>Version</th><th>Region</th><th>Capacity</th><th>CPU/Mem pack</th><th>Cost</th><th>Status</th></tr></thead><tbody><tr><td>eks-prod-01</td><td>EKS 1.28</td><td>us-east-1</td><td>42 nodes, m6i.2xl</td><td>32% / 58%</td><td>AED 124,800/mo</td><td><span class="status-badge danger">Rightsize</span></td></tr><tr><td>eks-prod-02</td><td>EKS 1.29</td><td>ap-south-1</td><td>18 nodes, m6i.xl</td><td>54% / 61%</td><td>AED 42,600/mo</td><td><span class="status-badge warning">Review</span></td></tr><tr><td>aks-prod-01</td><td>AKS 1.28</td><td>uaenorth</td><td>24 nodes, D4as_v5</td><td>61% / 72%</td><td>AED 81,400/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>aks-prod-02</td><td>AKS 1.28</td><td>uaenorth</td><td>12 nodes, D4as_v5</td><td>48% / 55%</td><td>AED 40,200/mo</td><td><span class="status-badge warning">Review</span></td></tr><tr><td>gke-ml-01</td><td>GKE 1.28</td><td>us-central1</td><td>16 nodes, n2-std-8</td><td>71% / 81%</td><td>AED 58,900/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>gke-ml-02</td><td>GKE 1.28</td><td>us-central1</td><td>10 nodes, n2-std-8</td><td>68% / 74%</td><td>AED 36,800/mo</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>eks-dev-01</td><td>EKS 1.29</td><td>us-east-1</td><td>8 nodes, m6i.xl</td><td>19% / 31%</td><td>AED 18,200/mo</td><td><span class="status-badge danger">Scale down</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

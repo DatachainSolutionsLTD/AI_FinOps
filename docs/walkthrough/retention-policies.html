@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retention Policies — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="retention-policies">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Compliance</li><li class="breadcrumb-item active">Retention Policies</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Retention Policies</h1>
+      <p class="page-subtitle">Data lifecycle rules for cost, audit, usage, and tenant data</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button><button class="btn primary">+ New policy</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-neutral">
+          <div class="stat-label">Active policies</div>
+          <div class="stat-value">14</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Classes covered</div>
+          <div class="stat-value">9 / 9</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Drafts</div>
+          <div class="stat-value">2</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Next auto-purge</div>
+          <div class="stat-value">Apr 30</div>
+          <div class="stat-sub">logs > 90d</div>
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Storage governed</div>
+          <div class="stat-value">4.2<span class="unit">TB</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search policies..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Data class</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Policies</div>
+    <div class="shell-count">16 policies</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Data class</th><th>Retention</th><th>Lifecycle</th><th>Legal-hold capable</th><th>Regulatory basis</th><th>Status</th></tr></thead><tbody><tr><td>RP-001</td><td>Audit events</td><td>7 years</td><td>Archive to cold after 1yr</td><td>Yes</td><td>SOC2, UAE PDPL</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-002</td><td>Cost raw (CUR)</td><td>3 years</td><td>Archive after 1yr</td><td>No</td><td>Internal</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-003</td><td>Cost normalized (FOCUS)</td><td>5 years</td><td>Archive after 2yr</td><td>No</td><td>CSRD, Finance</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-004</td><td>Usage events</td><td>2 years</td><td>—</td><td>No</td><td>Internal</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-005</td><td>Agent decision traces</td><td>2 years</td><td>Archive after 6mo</td><td>No</td><td>Explainability</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-006</td><td>User session logs</td><td>90 days</td><td>—</td><td>No</td><td>UAE PDPL</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-007</td><td>Anomaly records</td><td>5 years</td><td>Archive after 1yr</td><td>No</td><td>Evidence</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-008</td><td>Recommendations</td><td>3 years</td><td>Archive after 1yr</td><td>No</td><td>Internal</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-009</td><td>Budgets history</td><td>5 years</td><td>Archive after 2yr</td><td>No</td><td>Finance</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-010</td><td>Notifications</td><td>180 days</td><td>—</td><td>No</td><td>Internal</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-011</td><td>Tenant billing</td><td>7 years</td><td>Archive after 2yr</td><td>Yes</td><td>Finance, Tax</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-012</td><td>Support tickets</td><td>3 years</td><td>Archive after 1yr</td><td>No</td><td>Internal</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-013</td><td>Compliance reports</td><td>10 years</td><td>Archive after 2yr</td><td>Yes</td><td>SOC2, ISO</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-014</td><td>ML model snapshots</td><td>2 years</td><td>—</td><td>No</td><td>Explainability</td><td><span class="status-badge success">Active</span></td></tr><tr><td>RP-015-DRAFT</td><td>Carbon emissions</td><td>10 years</td><td>Archive after 5yr</td><td>Yes</td><td>CSRD</td><td><span class="status-badge info">Draft</span></td></tr><tr><td>RP-016-DRAFT</td><td>API request logs</td><td>30 days</td><td>—</td><td>No</td><td>Security</td><td><span class="status-badge info">Draft</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Policy Violations — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="policy-violations">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Manage</li><li class="breadcrumb-item active">Policy Violations</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Policy Violations</h1>
+      <p class="page-subtitle">Resources violating governance policies — tagging, security, cost ceilings</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button><button class="btn secondary">✓ Bulk acknowledge</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-warning">
+          <div class="stat-label">Open violations</div>
+          <div class="stat-value">142</div>
+          
+        </div><div class="stat-cell status-danger">
+          <div class="stat-label">High severity</div>
+          <div class="stat-value">18</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Avg age</div>
+          <div class="stat-value">2.4<span class="unit">days</span></div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Resolved 7d</div>
+          <div class="stat-value">64</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Auto-remediated</div>
+          <div class="stat-value">28</div>
+          <div class="stat-sub">40% of resolved</div>
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search violations..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Severity</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Policy</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Resource type</button><button class="filter-btn" type="button"><span class="icon">⚲</span>BU</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Violations</div>
+    <div class="shell-count">142 violations</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Resource</th><th>Policy</th><th>Rule</th><th>BU</th><th>Severity</th><th>Age</th></tr></thead><tbody><tr><td>PV-4821</td><td>Untagged EBS volume vol-0a8c2...</td><td>POL-TAG-01</td><td>Missing cost_center tag</td><td>Warehousing</td><td><span class="status-badge danger">High</span></td><td>6h ago</td></tr><tr><td>PV-4820</td><td>Public S3 bucket emarat-logs-temp</td><td>POL-SEC-02</td><td>Block public access</td><td>Data Platform</td><td><span class="status-badge danger">Critical</span></td><td>8h ago</td></tr><tr><td>PV-4819</td><td>RDS snapshot without encryption</td><td>POL-SEC-04</td><td>Encrypt at rest required</td><td>E-commerce</td><td><span class="status-badge danger">High</span></td><td>12h ago</td></tr><tr><td>PV-4818</td><td>Azure VM over AED 5K/mo (D64as)</td><td>POL-COST-01</td><td>VM size ceiling</td><td>Data Platform</td><td><span class="status-badge warning">Med</span></td><td>1d ago</td></tr><tr><td>PV-4817</td><td>EKS pod no resource limits</td><td>POL-K8S-02</td><td>Must set limits</td><td>Fleet Ops</td><td><span class="status-badge warning">Med</span></td><td>1d ago</td></tr><tr><td>PV-4816</td><td>RDS instance public-accessible</td><td>POL-SEC-03</td><td>No public DB</td><td>E-commerce</td><td><span class="status-badge danger">Critical</span></td><td>2d ago</td></tr><tr><td>PV-4815</td><td>Azure RG without environment tag</td><td>POL-TAG-02</td><td>Mandatory env tag</td><td>Warehousing</td><td><span class="status-badge danger">High</span></td><td>2d ago</td></tr><tr><td>PV-4814</td><td>S3 bucket no lifecycle policy</td><td>POL-COST-02</td><td>Cold data must tier</td><td>Data Platform</td><td><span class="status-badge info">Low</span></td><td>3d ago</td></tr><tr><td>PV-4813</td><td>IAM user with wildcard admin</td><td>POL-SEC-01</td><td>Least privilege</td><td>Platform</td><td><span class="status-badge danger">Critical</span></td><td>3d ago</td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

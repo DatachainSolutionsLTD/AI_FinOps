@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Governance Policies — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="governance-policies">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Manage</li><li class="breadcrumb-item active">Governance Policies</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Governance Policies</h1>
+      <p class="page-subtitle">Codified rules enforced across all tenant resources</p>
+      
+    </div>
+    
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-neutral">
+          <div class="stat-label">Active policies</div>
+          <div class="stat-value">24</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Enforced (auto-remediate)</div>
+          <div class="stat-value">9</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Warn-only</div>
+          <div class="stat-value">15</div>
+          
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Violations (open)</div>
+          <div class="stat-value">142</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Remediations 7d</div>
+          <div class="stat-value">28</div>
+          
+        </div></section><nav class="tab-nav" role="tablist"><button class="tab-btn " role="tab">Cost</button><button class="tab-btn " role="tab">Security</button><button class="tab-btn " role="tab">Tagging</button><button class="tab-btn " role="tab">Kubernetes</button><button class="tab-btn " role="tab">Data governance</button><button class="tab-btn active" role="tab">All (24)</button></nav><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search policies..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Domain</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Enforcement</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Policies</div>
+    <div class="shell-count">24 policies</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Statement</th><th>Domain</th><th>Enforcement</th><th>Violations</th><th>Owner</th><th>Status</th></tr></thead><tbody><tr><td>POL-TAG-01</td><td>All resources must have cost_center tag</td><td>Tagging</td><td>Warn</td><td>142 open</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-TAG-02</td><td>All resources must have environment tag</td><td>Tagging</td><td>Warn</td><td>38 open</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-TAG-03</td><td>All resources must have owner tag</td><td>Tagging</td><td>Warn</td><td>84 open</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-SEC-01</td><td>IAM policies must not contain wildcard admin</td><td>Security</td><td>Enforce — block deployment</td><td>1 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-SEC-02</td><td>S3 buckets must block public access</td><td>Security</td><td>Enforce — auto-remediate</td><td>0 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-SEC-03</td><td>RDS must not be publicly accessible</td><td>Security</td><td>Enforce — warn</td><td>1 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-SEC-04</td><td>Encrypt at rest for all storage</td><td>Security</td><td>Enforce — block creation</td><td>0 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-COST-01</td><td>No instance > AED 5K/mo without approval</td><td>Cost</td><td>Warn — route to approvals</td><td>1 open</td><td>Fatima Saleh</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-COST-02</td><td>S3 buckets must have lifecycle policy</td><td>Cost</td><td>Warn</td><td>14 open</td><td>Fatima Saleh</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-COST-03</td><td>No on-demand GPU > AED 8K/mo</td><td>Cost</td><td>Warn</td><td>0 open</td><td>Dr. Hassan Ali</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-K8S-01</td><td>All pods must have resource requests</td><td>Kubernetes</td><td>Warn</td><td>42 open</td><td>Yusuf Khan</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-K8S-02</td><td>All pods must have resource limits</td><td>Kubernetes</td><td>Warn</td><td>18 open</td><td>Yusuf Khan</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-K8S-03</td><td>No privileged containers in prod</td><td>Kubernetes</td><td>Enforce — block deployment</td><td>0 open</td><td>Yusuf Khan</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-DAT-01</td><td>Customer PII must not leave UAE region</td><td>Data</td><td>Enforce — block deployment</td><td>0 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr><tr><td>POL-DAT-02</td><td>Audit-grade buckets must be append-only</td><td>Data</td><td>Enforce — auto-remediate</td><td>0 open</td><td>Salma Yousef</td><td><span class="status-badge success">Active</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

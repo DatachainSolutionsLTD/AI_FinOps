@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feature Flags — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="feature-flags">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Admin — Tenant</li><li class="breadcrumb-item active">Feature Flags</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Feature Flags</h1>
+      <p class="page-subtitle">Enable or disable platform features per tenant</p>
+      <div class="header-meta"><span class="meta-text">Changes apply immediately. Flag state is audit-logged.</span></div>
+    </div>
+    
+  </div>
+</section><nav class="tab-nav" role="tablist"><button class="tab-btn active" role="tab">Core features</button><button class="tab-btn " role="tab">Experimental</button><button class="tab-btn " role="tab">Integrations</button><button class="tab-btn " role="tab">Beta access</button></nav><h2 class="section-heading">Core features</h2><div class="toggle-list"><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Automated anomaly detection</div>
+            <div class="toggle-desc">Runs every 15 minutes. Creates anomaly records and alerts on threshold breach.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Forecasting with ensemble model</div>
+            <div class="toggle-desc">Prophet + XGBoost residual correction with 12-month backtest.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Commitment recommendations</div>
+            <div class="toggle-desc">Rate Optimizer proposes RI/SP/CUD purchases based on baseline.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Carbon / sustainability tracking</div>
+            <div class="toggle-desc">Scope 2 emissions estimated per workload using provider-published factors.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Auto-apply safe recommendations</div>
+            <div class="toggle-desc">Apply recommendations with >95% confidence and <1K/mo impact without approval.</div>
+          </div>
+          <span class="toggle-switch "></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Real-time chargeback preview</div>
+            <div class="toggle-desc">Show BU-level cost allocation in real time rather than end-of-month only.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div></div><h2 class="section-heading">Experimental</h2><div class="toggle-list"><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Agent-generated IaC change PRs</div>
+            <div class="toggle-desc">Architecture Advisor can open PRs with Terraform/Pulumi changes for review.</div>
+          </div>
+          <span class="toggle-switch "></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Natural-language cost queries</div>
+            <div class="toggle-desc">Ask questions in chat and get cost-model-backed answers.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Predictive budget alerts</div>
+            <div class="toggle-desc">Notify 7-14 days before forecasted budget breach, not just at threshold.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Multi-cloud workload placement advisor</div>
+            <div class="toggle-desc">Recommends moving workloads across providers based on cost+carbon+latency.</div>
+          </div>
+          <span class="toggle-switch "></span>
+        </div></div><div class="sticky-actions">
+  <span></span>
+  <div class="actions">
+    <button class="btn secondary">Cancel</button>
+    <button class="btn primary">Changes applied</button>
+  </div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

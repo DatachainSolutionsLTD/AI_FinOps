@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workload Optimizer — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="workload-optimizer">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Workload Optimizer</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Workload Optimizer</h1>
+      <p class="page-subtitle">Rightsizing recommendations for EC2, RDS, Azure VMs, Cloud SQL</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Weekly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-info">
+  <div class="kpi-label">Recommendations</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">147</span>
+    
+  </div>
+  <div class="kpi-sub">34 high-confidence</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Monthly savings</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">318K</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>+24%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Applied YTD</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">84</span>
+    
+  </div>
+  <div class="kpi-sub">AED 1.64M saved</div>
+</div><div class="kpi-card status-neutral">
+  <div class="kpi-label">Avg confidence</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">87</span><span class="kpi-unit">%</span>
+    
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">147 active rightsizing opportunities. Top savings come from downsizing 12 over-provisioned EC2 m6i.4xlarge instances to m6i.2xlarge (all averaged <25% CPU for 14+ days). Risk assessment: all 12 candidates have stable traffic patterns with p99 CPU <45% — safe to apply.</p>
+    <ul class="narrative-highlights"><li>Top recommendation: prod-api-fleet-01 m6i.4xl → m6i.2xl (AED 14.2K/mo)</li><li>34 recommendations at >90% confidence — auto-applicable</li><li>Average historical accuracy of high-confidence recs: 96%</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Workload Optimizer Agent</span> · <span class="generated-at">8 min ago</span>
+    </div>
+  </div>
+</section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Recommendations</div>
+    <div class="shell-count">147 recommendations</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Resource</th><th>Current</th><th>Recommended</th><th>Signal</th><th>Savings/mo</th><th>Confidence</th><th>Status</th></tr></thead><tbody><tr><td>prod-api-01</td><td>EC2 m6i.4xlarge</td><td>m6i.2xlarge</td><td>18% avg CPU</td><td>AED 14,200/mo</td><td>94%</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>prod-api-02</td><td>EC2 m6i.4xlarge</td><td>m6i.2xlarge</td><td>21% avg CPU</td><td>AED 14,200/mo</td><td>92%</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>prod-api-03</td><td>EC2 m6i.4xlarge</td><td>m6i.2xlarge</td><td>23% avg CPU</td><td>AED 14,200/mo</td><td>91%</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>rds-prod-01</td><td>RDS db.r6g.2xl</td><td>db.r6g.xl</td><td>32% avg CPU, 48% mem</td><td>AED 8,400/mo</td><td>88%</td><td><span class="status-badge warning">Review</span></td></tr><tr><td>azure-vm-01</td><td>D8as_v5</td><td>D4as_v5</td><td>24% avg CPU</td><td>AED 6,200/mo</td><td>93%</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>azure-vm-02</td><td>D16as_v5</td><td>D8as_v5</td><td>19% avg CPU</td><td>AED 9,800/mo</td><td>95%</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>gke-node-pool</td><td>n2-highmem-8</td><td>n2-standard-8</td><td>38% avg mem</td><td>AED 4,100/mo</td><td>78%</td><td><span class="status-badge warning">Review</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

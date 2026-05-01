@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agent Activity — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="agent-activity">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Coordinate</li><li class="breadcrumb-item active">Agent Activity</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Agent Activity</h1>
+      <p class="page-subtitle">Live feed of all agent executions, decisions, and conflicts</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button><button class="btn secondary">⏸ Pause all</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-success">
+          <div class="stat-label">Active agents</div>
+          <div class="stat-value">32 / 32</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Executions (24h)</div>
+          <div class="stat-value">8,124</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Running now</div>
+          <div class="stat-value">14</div>
+          
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Errors (24h)</div>
+          <div class="stat-value">6</div>
+          <div class="stat-sub">all retried ok</div>
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Avg runtime</div>
+          <div class="stat-value">4.8<span class="unit">s</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search by agent, action, or trace ID..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Agent</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Severity</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Executions (24h)</div>
+    <div class="shell-count">8124 executions (24h)</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Timestamp</th><th>Agent</th><th>Action</th><th>Trace ID</th><th>Duration</th><th>Status</th></tr></thead><tbody><tr><td>Apr 14 14:32:18</td><td>Anomaly Detection</td><td>Scored 48 new data points</td><td>tr-8af32c1</td><td>142ms</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:31:52</td><td>Workload Optimizer</td><td>Refreshed 18 rightsize recs</td><td>tr-8af32b2</td><td>3.4s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:30:44</td><td>Ingestion Agent</td><td>AWS CUR hourly sync (4M rows)</td><td>tr-8af3299</td><td>28.1s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:29:12</td><td>Cost Normalization</td><td>FOCUS re-map 4.2M rows</td><td>tr-8af3281</td><td>14.8s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:28:48</td><td>Budget Guardian</td><td>Evaluated 12 budgets</td><td>tr-8af3275</td><td>841ms</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:27:09</td><td>Allocation Agent</td><td>Applied rule 'Fleet Ops'</td><td>tr-8af3268</td><td>6.1s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:26:31</td><td>Forecasting</td><td>Refreshed 30d forecast</td><td>tr-8af3254</td><td>11.2s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:25:52</td><td>Explainability</td><td>Generated narrative for CE</td><td>tr-8af324a</td><td>2.8s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:24:18</td><td>Storage Optimizer</td><td>Scanned 412 S3 buckets</td><td>tr-8af323f</td><td>18.4s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:22:47</td><td>Network Optimizer</td><td>Detected NAT spike ANM-0342</td><td>tr-8af322a</td><td>3.1s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:21:06</td><td>GCP Connector</td><td>Retry on stale export</td><td>tr-8af3218</td><td>8.4s</td><td><span class="status-badge warning">Warning</span></td></tr><tr><td>Apr 14 14:19:33</td><td>Tagging Hygiene</td><td>Full scan: 14,832 resources</td><td>tr-8af3201</td><td>42.7s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:18:22</td><td>Rate Optimizer</td><td>Evaluated 6 commitment plans</td><td>tr-8af31f8</td><td>5.2s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:17:04</td><td>Orchestrator</td><td>Resolved conflict CRA-214</td><td>tr-8af31ed</td><td>1.1s</td><td><span class="status-badge success">Success</span></td></tr><tr><td>Apr 14 14:15:48</td><td>Assessment Agent</td><td>Recomputed maturity scores</td><td>tr-8af31dc</td><td>18.6s</td><td><span class="status-badge success">Success</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

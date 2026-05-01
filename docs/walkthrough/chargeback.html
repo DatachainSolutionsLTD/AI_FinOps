@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chargeback — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="chargeback">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Manage</li><li class="breadcrumb-item active">Chargeback</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Chargeback</h1>
+      <p class="page-subtitle">Cost allocation to business units, showback/chargeback invoicing</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-success">
+  <div class="kpi-label">Total allocated</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">3.04M</span><span class="kpi-unit">AED</span>
+    
+  </div>
+  <div class="kpi-sub">93.8% of 3.24M spend</div>
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Unallocated</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">200K</span><span class="kpi-unit">AED</span>
+    
+  </div>
+  <div class="kpi-sub">to be investigated</div>
+</div><div class="kpi-card status-info">
+  <div class="kpi-label">Business units</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">8</span>
+    
+  </div>
+  <div class="kpi-sub">receiving showback</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Invoices generated</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">8</span>
+    
+  </div>
+  <div class="kpi-sub">last cycle</div>
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">April chargeback cycle completed on Apr 13 with 93.8% allocation rate (up from 89.1% March). Unallocated AED 200K consists of: shared platform costs (AED 124K, will be spread), untagged Azure RGs (AED 36K, flagged), and DR/backup infrastructure (AED 40K, assigned to Platform BU). 8 BU invoices queued for Apr 30.</p>
+    
+    <div class="narrative-meta">
+      <span class="agent-name">Chargeback Agent</span> · <span class="generated-at">10 min ago</span>
+    </div>
+  </div>
+</section><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Allocation by business unit</div>
+  </div>
+  <div class="ch-body"><div class="donut-wrap">
+      <svg viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="BU allocation"><path d="M 110.0 22.0 A 88.0 88.0 0 0 1 188.897967789652 148.97577040499698 L 158.91674002958422 134.16497765109813 A 54.56 54.56 0 0 0 110.0 55.44 Z" fill="var(--finops-brand-primary)"/><path d="M 188.897967789652 148.97577040499698 A 88.0 88.0 0 0 1 93.72488688010289 196.4819096281676 L 99.90942986566378 163.61878396946395 A 54.56 54.56 0 0 0 158.91674002958422 134.16497765109813 Z" fill="var(--finops-brand-secondary)"/><path d="M 93.72488688010289 196.4819096281676 A 88.0 88.0 0 0 1 27.128814802236818 139.6034907387294 L 58.61986517738682 128.35416425801222 A 54.56 54.56 0 0 0 99.90942986566378 163.61878396946395 Z" fill="var(--finops-brand-tertiary)"/><path d="M 27.128814802236818 139.6034907387294 A 88.0 88.0 0 0 1 33.13164418282655 67.16011351597186 L 62.34161939335246 83.43927037990255 A 54.56 54.56 0 0 0 58.61986517738682 128.35416425801222 Z" fill="var(--finops-warning)"/><path d="M 33.13164418282655 67.16011351597186 A 88.0 88.0 0 0 1 69.72506274662001 31.757240403751695 L 85.0295389029044 61.48948905032605 A 54.56 54.56 0 0 0 62.34161939335246 83.43927037990255 Z" fill="#7b8a7e"/><path d="M 69.72506274662001 31.757240403751695 A 88.0 88.0 0 0 1 109.99999999999999 22.0 L 109.99999999999999 55.44 A 54.56 54.56 0 0 0 85.0295389029044 61.48948905032605 Z" fill="#a8b2a6"/></svg>
+      <div class="donut-legend"><div class="legend-item"><span class="dot" style="background:var(--finops-brand-primary)"></span>Fleet Ops <span class="val">32%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-secondary)"></span>E-commerce <span class="val">21%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-tertiary)"></span>Warehousing <span class="val">17%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-warning)"></span>Data Platform <span class="val">14%</span></div><div class="legend-item"><span class="dot" style="background:#7b8a7e"></span>Customer Portal <span class="val">9%</span></div><div class="legend-item"><span class="dot" style="background:#a8b2a6"></span>Others (3) <span class="val">8%</span></div></div>
+    </div></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Month-over-month — top 5 BUs</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="BU MoM"><rect x="68.8" y="117.2066706372841" width="86.39999999999999" height="92.7933293627159" fill="var(--finops-brand-primary)" rx="3"/><text x="112.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Fleet Ops</text><rect x="212.8" y="163.60333531864205" width="86.39999999999999" height="46.39666468135795" fill="var(--finops-brand-primary)" rx="3"/><text x="256.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">E-com</text><rect x="356.80000000000007" y="233.76414532459796" width="86.39999999999999" height="-23.764145324597976" fill="var(--finops-brand-primary)" rx="3"/><text x="400.00000000000006" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Ware</text><rect x="500.8" y="44.78260869565216" width="86.39999999999999" height="165.21739130434784" fill="var(--finops-warning)" rx="3"/><text x="544.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Data</text><rect x="644.8" y="230.36926742108398" width="86.39999999999999" height="-20.36926742108398" fill="var(--finops-brand-primary)" rx="3"/><text x="688.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">CustPortal</text></svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Business units</div>
+    <div class="shell-count">8 business units</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Business unit</th><th>Code</th><th>April spend</th><th>March spend</th><th>Δ MoM</th><th>Status</th></tr></thead><tbody><tr><td>Fleet Operations</td><td>FLT-001</td><td>AED 982,400</td><td>AED 904,100</td><td>+8.7%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>E-commerce</td><td>ECM-002</td><td>AED 628,200</td><td>AED 603,500</td><td>+4.1%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>Warehousing</td><td>WHS-003</td><td>AED 504,700</td><td>AED 515,600</td><td>−2.1%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>Data Platform</td><td>DAT-004</td><td>AED 412,400</td><td>AED 359,800</td><td>+14.6%</td><td><span class="status-badge warning">Review</span></td></tr><tr><td>Customer Portal</td><td>CUS-005</td><td>AED 284,100</td><td>AED 289,200</td><td>−1.8%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>Finance Systems</td><td>FIN-006</td><td>AED 108,400</td><td>AED 102,100</td><td>+6.2%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>HR & People</td><td>HRP-007</td><td>AED 71,200</td><td>AED 68,400</td><td>+4.1%</td><td><span class="status-badge success">Invoice ready</span></td></tr><tr><td>IT / Shared</td><td>ITS-008</td><td>AED 50,800</td><td>AED 48,200</td><td>+5.4%</td><td><span class="status-badge success">Invoice ready</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

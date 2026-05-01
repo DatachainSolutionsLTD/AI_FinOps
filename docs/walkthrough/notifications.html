@@ -1,0 +1,111 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Notifications — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="notifications">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Admin — Tenant</li><li class="breadcrumb-item active">Notifications</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Notifications</h1>
+      <p class="page-subtitle">Configure alerts and digests by event type, severity, and channel</p>
+      <div class="header-meta"><span class="meta-chip info"><span>●</span> Primary channel: #finops-alerts (Slack)</span></div>
+    </div>
+    
+  </div>
+</section><nav class="tab-nav" role="tablist"><button class="tab-btn active" role="tab">Alerts</button><button class="tab-btn " role="tab">Digests</button><button class="tab-btn " role="tab">Channels</button><button class="tab-btn " role="tab">Quiet hours</button></nav><h2 class="section-heading">Alert rules</h2><div class="toggle-list"><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Anomaly — High severity</div>
+            <div class="toggle-desc">Alert immediately when anomaly severity = High. Slack + email.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Anomaly — Medium severity</div>
+            <div class="toggle-desc">Alert within 5 min of detection. Slack only.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Budget — 80% utilization</div>
+            <div class="toggle-desc">Alert when any budget reaches 80% utilization. Slack + email.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Budget — 100% breach</div>
+            <div class="toggle-desc">Alert + page-on-call when any budget breaches 100%. Slack + email + PagerDuty.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Ingestion failure</div>
+            <div class="toggle-desc">Alert when any CUR/EA/GCP export fails for > 1 hour. Slack + PagerDuty.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Policy violation — Critical</div>
+            <div class="toggle-desc">Alert immediately on any Critical policy violation. Slack + email.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">New recommendation (savings > AED 10K/mo)</div>
+            <div class="toggle-desc">Alert owner on large recommendation. Slack + email.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Commitment expiring (<30 days)</div>
+            <div class="toggle-desc">Alert FinOps lead 30 days before RI/SP expires. Email.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Agent error rate elevated (>5%)</div>
+            <div class="toggle-desc">Alert platform ops if an agent's error rate exceeds 5% in 1h window. PagerDuty.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Forecast drift (>10% MoM)</div>
+            <div class="toggle-desc">Alert when forecast changes by more than 10% month-over-month. Slack.</div>
+          </div>
+          <span class="toggle-switch "></span>
+        </div></div><h2 class="section-heading">Digests</h2><div class="toggle-list"><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Executive weekly digest</div>
+            <div class="toggle-desc">Sent Monday 09:00 to executives. Trend, anomalies, savings, risk.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Engineering weekly digest</div>
+            <div class="toggle-desc">Sent Monday 09:00 to engineers. Rightsize opps, tagging gaps, budget.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">FinOps analyst daily summary</div>
+            <div class="toggle-desc">Sent daily 08:00. New anomalies, approvals pending, forecast delta.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div><div class="toggle-row">
+          <div class="toggle-info">
+            <div class="toggle-name">Sustainability monthly</div>
+            <div class="toggle-desc">Sent 1st of month. Carbon trend, green-region migrations, recommendations.</div>
+          </div>
+          <span class="toggle-switch on"></span>
+        </div></div><div class="sticky-actions">
+  <span></span>
+  <div class="actions">
+    <button class="btn secondary">Cancel</button>
+    <button class="btn primary">Save changes</button>
+  </div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

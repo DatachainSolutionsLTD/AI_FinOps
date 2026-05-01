@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Architecture Advisor — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="architecture-advisor">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Architecture Advisor</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Architecture Advisor</h1>
+      <p class="page-subtitle">Structural recommendations: service swaps, pattern changes, regional placement</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Weekly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-info">
+  <div class="kpi-label">Active advisories</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">18</span>
+    
+  </div>
+  <div class="kpi-sub">4 high-impact</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Potential savings</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">1.12M</span><span class="kpi-unit">AED/yr</span>
+    
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Implementation effort</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">Medium</span>
+    
+  </div>
+  <div class="kpi-sub">avg 3-6 weeks</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Applied YTD</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">7</span>
+    
+  </div>
+  <div class="kpi-sub">AED 380K saved</div>
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Highest-leverage structural opportunity: migrate the `events-pipeline` from Kafka + EC2 (AED 38K/mo) to managed EventBridge + Lambda, reducing both cost (AED 14K/mo forecast) and ops toil. Effort: ~4 weeks. Second: consolidate the 3 RDS PostgreSQL instances serving order/catalog/fulfilment into Aurora Serverless v2 with database-per-service isolation — AED 18K/mo.</p>
+    <ul class="narrative-highlights"><li>events-pipeline: Kafka-on-EC2 → EventBridge+Lambda → AED 24K/mo saved</li><li>Three monolithic RDS → Aurora Serverless v2 → AED 18K/mo</li><li>Shift /api/static from ECS to CloudFront + S3 → AED 6K/mo, lower latency</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Architecture Advisor Agent</span> · <span class="generated-at">4 hrs ago</span>
+    </div>
+  </div>
+</section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Advisories</div>
+    <div class="shell-count">18 advisories</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Workload</th><th>Change</th><th>Annual savings</th><th>Effort</th><th>Confidence</th><th>Status</th></tr></thead><tbody><tr><td>events-pipeline</td><td>Kafka on EC2 → EventBridge + Lambda</td><td>AED 24K/mo</td><td>Medium (4w)</td><td>High</td><td><span class="status-badge info">Prioritized</span></td></tr><tr><td>order/catalog/fulfilment</td><td>3× RDS → Aurora Serverless v2</td><td>AED 18K/mo</td><td>Large (8w)</td><td>High</td><td><span class="status-badge warning">In review</span></td></tr><tr><td>/api/static</td><td>ECS → CloudFront + S3</td><td>AED 6K/mo</td><td>Small (1w)</td><td>Medium</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>batch-etl-nightly</td><td>EMR → Glue + Athena</td><td>AED 11K/mo</td><td>Medium (5w)</td><td>Medium</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>email-sender</td><td>SQS + Lambda → SES native</td><td>AED 3K/mo</td><td>Small (1w)</td><td>Low</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>image-resize</td><td>ECS → Lambda + S3 Object Lambda</td><td>AED 4K/mo</td><td>Small (2w)</td><td>Medium</td><td><span class="status-badge success">Ready</span></td></tr><tr><td>cache-layer</td><td>Redis self-hosted → ElastiCache Serverless</td><td>AED 8K/mo</td><td>Medium (3w)</td><td>Medium</td><td><span class="status-badge warning">Review</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Onboarding · FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+<style>
+.wizard-wrap { max-width: 860px; margin: 40px auto; padding: 0 24px; }
+.wizard-header { margin-bottom: 24px; text-align: center; }
+.wizard-header h1 { font-size: 28px; margin-bottom: 6px; }
+.wizard-header p { color: var(--finops-text-tertiary); }
+.wizard-card { background: #fff; border: 1px solid var(--finops-border-default); border-radius: var(--finops-radius-lg); overflow: hidden; }
+.wizard-body { padding: 32px; }
+.wizard-footer { padding: 18px 32px; background: var(--finops-bg-subtle); border-top: 1px solid var(--finops-border-default); display: flex; justify-content: space-between; align-items: center; }
+.opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 20px; }
+.opt-card {
+  padding: 18px; border: 1.5px solid var(--finops-border-default);
+  border-radius: var(--finops-radius-md); cursor: pointer;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.opt-card.selected { border-color: var(--finops-brand-primary); background: var(--finops-brand-primary-subtle); }
+.opt-card h4 { font-size: 14px; }
+.opt-card p { font-size: 12px; color: var(--finops-text-tertiary); }
+.opt-card .logo { font-size: 22px; }
+.checklist { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+.checklist .ci {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 14px; background: var(--finops-bg-subtle); border-radius: var(--finops-radius-md);
+  font-size: 13px;
+}
+.checklist .ci .c { color: var(--finops-success); font-weight: 700; }
+.checklist .ci .sp { color: var(--finops-warning); }
+</style>
+</head>
+<body data-no-shell>
+
+<div class="demo-banner">◉ DEMO WALKTHROUGH — <a href="index.html">Back to walkthrough index →</a></div>
+
+<div class="wizard-wrap">
+
+  <div class="wizard-header">
+    <h1>Welcome to FinOps Platform</h1>
+    <p>Let's get your tenant set up in 4 quick steps. You can come back to any of these later.</p>
+  </div>
+
+  <div class="stepper" style="margin-bottom:24px;">
+    <div class="step done"><span class="num">✓</span>Organization</div>
+    <div class="step done"><span class="num">✓</span>Connect clouds</div>
+    <div class="step active"><span class="num">3</span>Invite team</div>
+    <div class="step"><span class="num">4</span>Finish</div>
+  </div>
+
+  <div class="wizard-card">
+    <div class="wizard-body">
+      <h3 style="margin-bottom:6px;">Step 3 of 4 · Invite your team</h3>
+      <p style="color:var(--finops-text-tertiary);font-size:13px;margin-bottom:8px;">
+        Add teammates who will be using the platform. You can assign them roles now or later.
+      </p>
+
+      <div class="narrative" style="margin-top:18px;">
+        <span class="label">◉ Recommendation</span>
+        Add at least one <strong>Auditor</strong> and one <strong>Finance</strong> user so governance reports and chargeback approvals can proceed without waiting on you. You can change or revoke roles anytime.
+      </div>
+
+      <table class="table" style="margin-top:18px;">
+        <thead>
+          <tr><th>Email</th><th>Role</th><th>Groups</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>yusuf.khan@emarat.ae</td>
+            <td><span class="badge badge-info">Engineering</span></td>
+            <td class="text-muted text-sm">Prod, Staging</td>
+            <td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td>
+          </tr>
+          <tr>
+            <td>fatima.saleh@emarat.ae</td>
+            <td><span class="badge badge-success">FinOps Analyst</span></td>
+            <td class="text-muted text-sm">Data, Analytics</td>
+            <td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td>
+          </tr>
+          <tr>
+            <td>omar.tariq@emarat.ae</td>
+            <td><span class="badge badge-warning">Executive Viewer</span></td>
+            <td class="text-muted text-sm">Executives</td>
+            <td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td>
+          </tr>
+          <tr>
+            <td>salma.yousef@emarat.ae</td>
+            <td><span class="badge badge-neutral">Auditor</span></td>
+            <td class="text-muted text-sm">Compliance</td>
+            <td class="row-actions"><button class="btn btn-ghost btn-sm">Remove</button></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="flex flex-gap-3 mt-4" style="align-items:flex-end;">
+        <div class="form-field" style="flex:2;margin-bottom:0;">
+          <label>Email address</label>
+          <input class="form-input" type="email" placeholder="teammate@emarat.ae">
+        </div>
+        <div class="form-field" style="flex:1;margin-bottom:0;">
+          <label>Role</label>
+          <select class="form-select">
+            <option>FinOps Analyst</option>
+            <option>Engineering</option>
+            <option>Finance</option>
+            <option>Executive Viewer</option>
+            <option>Auditor</option>
+            <option>Read Only</option>
+          </select>
+        </div>
+        <button class="btn btn-secondary">+ Add</button>
+      </div>
+    </div>
+    <div class="wizard-footer">
+      <a href="#" class="btn btn-ghost">Skip for now</a>
+      <div class="flex flex-gap-2">
+        <button class="btn btn-secondary">← Back</button>
+        <a href="dashboard.html" class="btn btn-primary">Continue →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="checklist">
+    <div class="ci"><span class="c">✓</span> Tenant created — Emarat Logistics (EMARAT-LOG)</div>
+    <div class="ci"><span class="c">✓</span> AWS CUR connected — 12 accounts, initial sync complete</div>
+    <div class="ci"><span class="c">✓</span> Azure Cost Management connected — 6 subscriptions</div>
+    <div class="ci"><span class="sp">◷</span> Team invitations — 4 added, pending send</div>
+    <div class="ci"><span style="opacity:0.4">○</span> First cost allocation rule — skipped (will auto-detect)</div>
+  </div>
+
+</div>
+
+</body>
+</html>

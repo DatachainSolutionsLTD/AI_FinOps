@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rate Optimizer — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="rate-optimizer">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">Rate Optimizer</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Rate Optimizer</h1>
+      <p class="page-subtitle">Commitment plans (RI, SP, CUD), spot usage, pricing elections</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-warning">
+  <div class="kpi-label">Commitment coverage</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">64</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta flat"><span class="arrow">↓</span>12pp below peer</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">On-demand spend</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">1.21M</span><span class="kpi-unit">AED/mo</span>
+    
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Savings opportunity</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">486K</span><span class="kpi-unit">AED/yr</span>
+    
+  </div>
+  <div class="kpi-sub">3yr CSP baseline</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Commitment utilization</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">94</span><span class="kpi-unit">%</span>
+    
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Commitment coverage is 64% vs peer median of 78%. Recommend purchasing AED 2.1M of 3-year Compute Savings Plan tied to measured baseline (last 12-month p10) — this would lift coverage to 82% and deliver AED 486K annual savings with 0% risk of underutilization based on backtesting.</p>
+    <ul class="narrative-highlights"><li>Baseline spend eligible for SP: AED 14.6M/yr</li><li>Current commit: AED 9.4M/yr (coverage 64%)</li><li>Proposed: AED 11.5M/yr → +18pp coverage, AED 486K saved</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Rate Optimizer Agent</span> · <span class="generated-at">2 hrs ago</span>
+    </div>
+  </div>
+</section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Commitments</div>
+    <div class="shell-count">6 commitments</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Commitment</th><th>State</th><th>Cost</th><th>Annual savings</th><th>Utilization</th><th>Status</th></tr></thead><tbody><tr><td>Compute SP (3yr, all upfront)</td><td>Proposed</td><td>AED 2.1M upfront</td><td>AED 486K/yr</td><td>100%</td><td><span class="status-badge warning">Review</span></td></tr><tr><td>EC2 RI r6i (3yr)</td><td>Active</td><td>AED 320K upfront</td><td>AED 94K/yr</td><td>92%</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>RDS RI db.r6g (1yr)</td><td>Active</td><td>AED 180K upfront</td><td>AED 48K/yr</td><td>97%</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Azure Savings Plan (3yr)</td><td>Active</td><td>AED 480K/yr</td><td>AED 128K/yr</td><td>88%</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>GCP CUD n2-std (1yr)</td><td>Active</td><td>AED 96K/yr</td><td>AED 22K/yr</td><td>91%</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Spot target — ML training</td><td>Active</td><td>60% spot</td><td>AED 142K/yr saved</td><td>—</td><td><span class="status-badge info">Expand</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

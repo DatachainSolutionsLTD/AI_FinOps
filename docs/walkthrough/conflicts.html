@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conflicts — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="conflicts">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Coordinate</li><li class="breadcrumb-item active">Conflicts</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Conflicts</h1>
+      <p class="page-subtitle">Agent recommendations that contradict one another — resolved by Orchestrator</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-warning">
+          <div class="stat-label">Open conflicts</div>
+          <div class="stat-value">3</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Resolved (30d)</div>
+          <div class="stat-value">28</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Auto-resolved</div>
+          <div class="stat-value">22</div>
+          <div class="stat-sub">79% of resolved</div>
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Escalated</div>
+          <div class="stat-value">2</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Avg resolution time</div>
+          <div class="stat-value">14<span class="unit">min</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search conflicts..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Agents</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Severity</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Conflicts</div>
+    <div class="shell-count">31 conflicts</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Agents</th><th>Summary</th><th>Severity</th><th>Status</th><th>Owner</th></tr></thead><tbody><tr><td>CFT-218</td><td>Sustainability vs Rate Optimizer</td><td>Move batch-ETL to eu-north-1 (carbon) vs keep in ap-south-1 (RI utilization)</td><td><span class="status-badge danger">High</span></td><td>Escalated</td><td>Noora Al Marri</td></tr><tr><td>CFT-217</td><td>Workload Opt. vs Architecture Adv.</td><td>Rightsize RDS db.r6g.2xl→xl vs migrate to Aurora Serverless</td><td><span class="status-badge warning">Med</span></td><td>In review</td><td>Yusuf Khan</td></tr><tr><td>CFT-216</td><td>Container Opt. vs SRE policy</td><td>Scale eks-dev-01 down 8→4 vs minimum-node SRE rule</td><td><span class="status-badge info">Low</span></td><td>Open</td><td>Yusuf Khan</td></tr><tr><td>CFT-215</td><td>Rate Optimizer vs Governance</td><td>3yr SP purchase vs >1yr commitment policy</td><td><span class="status-badge danger">High</span></td><td>Resolved — approved with exception</td><td>Omar Tariq</td></tr><tr><td>CFT-214</td><td>Storage Opt. vs Compliance</td><td>Tier logs to Deep Archive vs 7-yr retrieval SLA</td><td><span class="status-badge warning">Med</span></td><td>Resolved — chose IA tier</td><td>Salma Yousef</td></tr><tr><td>CFT-213</td><td>GPU Optimizer vs Workload Opt.</td><td>Decom gpu-dev-01 vs shared dev resource policy</td><td><span class="status-badge info">Low</span></td><td>Resolved — scheduled</td><td>Dr. Hassan Ali</td></tr><tr><td>CFT-212</td><td>Network Opt. vs Security</td><td>Apply VPC endpoints vs security-group review SLA</td><td><span class="status-badge warning">Med</span></td><td>Resolved — fast-tracked</td><td>Salma Yousef</td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

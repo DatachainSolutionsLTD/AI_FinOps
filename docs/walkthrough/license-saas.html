@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>License & SaaS — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="license-saas">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Optimize</li><li class="breadcrumb-item active">License & SaaS</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">License & SaaS</h1>
+      <p class="page-subtitle">Track software subscriptions, seat utilization, and renewal risk</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-warning">
+  <div class="kpi-label">Annual SaaS spend</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">1.84M</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>11.2%</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Seat utilization</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">64</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta flat"><span class="arrow">↓</span>3pp</span>
+  </div>
+  
+</div><div class="kpi-card status-info">
+  <div class="kpi-label">Renewals next 90d</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">14</span>
+    
+  </div>
+  <div class="kpi-sub">worth AED 624K</div>
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Reclaim opportunity</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">286K</span><span class="kpi-unit">AED/yr</span>
+    <span class="kpi-delta flat"><span class="arrow">→</span>486 unused seats</span>
+  </div>
+  
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">Seat utilization across 24 SaaS subscriptions is 64% — below the 75% healthy threshold. Largest waste: Salesforce (128 unused seats = AED 94K/yr), Atlassian suite (84 unused = AED 41K/yr), GitHub Enterprise (42 unused = AED 28K/yr). Renewal for Tableau Enterprise is in 23 days — recommend downgrading from 200 → 150 seats (AED 72K/yr saved).</p>
+    
+    <div class="narrative-meta">
+      <span class="agent-name">License & SaaS Agent</span> · <span class="generated-at">2 hrs ago</span>
+    </div>
+  </div>
+</section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Subscriptions</div>
+    <div class="shell-count">8 subscriptions</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Product</th><th>Seats (used/total)</th><th>Utilization</th><th>Annual cost</th><th>Renewal</th><th>Status</th></tr></thead><tbody><tr><td>Salesforce Sales Cloud</td><td>420 / 548</td><td>76.6%</td><td>AED 542,400/yr</td><td>Aug 12, 2026</td><td><span class="status-badge warning">Reclaim 128</span></td></tr><tr><td>Microsoft 365 E5</td><td>480 / 500</td><td>96.0%</td><td>AED 318,000/yr</td><td>Oct 01, 2026</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Atlassian Cloud (Jira+Conf)</td><td>216 / 300</td><td>72.0%</td><td>AED 148,200/yr</td><td>Jun 15, 2026</td><td><span class="status-badge warning">Reclaim 84</span></td></tr><tr><td>Tableau Enterprise</td><td>142 / 200</td><td>71.0%</td><td>AED 288,000/yr</td><td>May 07, 2026</td><td><span class="status-badge danger">Renewal 23d</span></td></tr><tr><td>GitHub Enterprise</td><td>108 / 150</td><td>72.0%</td><td>AED 101,250/yr</td><td>Jul 22, 2026</td><td><span class="status-badge warning">Reclaim 42</span></td></tr><tr><td>Zoom Business</td><td>340 / 400</td><td>85.0%</td><td>AED 96,000/yr</td><td>Sep 30, 2026</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Datadog Pro</td><td>84 hosts</td><td>—</td><td>AED 176,400/yr</td><td>Jan 15, 2027</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Snowflake Enterprise</td><td>—</td><td>variable</td><td>AED 412,000/yr</td><td>Dec 31, 2026</td><td><span class="status-badge info">Review</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

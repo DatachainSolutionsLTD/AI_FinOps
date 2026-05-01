@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><title>Tenant Health · FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/shell.css">
+</head>
+<body data-active="health">
+<main>
+  <header class="page-header with-breadcrumb">
+    <div class="page-header-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item current"><span class="breadcrumb-current" aria-current="page">Overview</span></li><li class="breadcrumb-item current"><span class="breadcrumb-current" aria-current="page">Tenant Health</span></li></ol></nav>
+      <div class="page-header-top">
+        <div class="page-header-text">
+          <h1 class="page-title">Tenant Health</h1>
+          <p class="page-subtitle">Holistic view of FinOps maturity and operational health</p>
+        </div>
+        <div class="page-header-actions"><button class="btn btn-outline">Export snapshot</button></div>
+      </div>
+      
+    </div>
+  </header>
+
+  
+  
+  <aside class="narrative-block" role="note">
+    <div class="narrative-icon">✦</div>
+    <div class="narrative-content">
+      <div class="narrative-attribution">
+        <span class="sparkle">✦</span>
+        <span>A21 Assessment · Health rollup</span>
+        <span class="attribution-time">· 3h ago</span>
+      </div>
+      <div class="narrative-text">Overall health: <strong>Healthy (87 / 100)</strong>. Top improvement areas: raise tagging coverage from 87% to 90%+, reduce EOM forecast variance, and enroll the 3 new AWS accounts into governance policies.</div>
+    </div>
+  </aside>
+
+  <section class="kpi-row">
+    
+    <article class="kpi-card status-success">
+      <div class="kpi-label">Overall score</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">87</div>
+        <div class="kpi-unit">/ 100</div>
+        <div class="kpi-delta good"><span class="arrow">▲</span>4 pts QoQ</div>
+      </div>
+      
+    </article>
+    
+    <article class="kpi-card status-success">
+      <div class="kpi-label">FinOps maturity</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">Run</div>
+        
+        
+      </div>
+      <div class="kpi-footer-label">Crawl → Walk → Run</div>
+    </article>
+    
+    <article class="kpi-card status-success">
+      <div class="kpi-label">Policy compliance</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">94</div>
+        <div class="kpi-unit">%</div>
+        <div class="kpi-delta good"><span class="arrow">▲</span>2pp</div>
+      </div>
+      
+    </article>
+    
+    <article class="kpi-card status-success">
+      <div class="kpi-label">Data freshness</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">12</div>
+        <div class="kpi-unit">min</div>
+        
+      </div>
+      <div class="kpi-footer-label">Last sync OK</div>
+    </article>
+  </section>
+
+  <section class="chart-grid">
+    <section class="chart-card">
+      <header class="ch-header"><h3 class="ch-title">Capability scores</h3></header>
+      <div class="ch-body">
+        <div class="mb-4"><div class="flex flex-between mb-2"><span>Cost visibility</span><strong>92</strong></div><div class="progress-bar success"><div class="fill" style="width:92%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span>Allocation accuracy</span><strong>88</strong></div><div class="progress-bar success"><div class="fill" style="width:88%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span>Forecasting</span><strong>84</strong></div><div class="progress-bar"><div class="fill" style="width:84%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span>Optimization automation</span><strong>78</strong></div><div class="progress-bar warning"><div class="fill" style="width:78%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span>Tagging &amp; governance</span><strong>72</strong></div><div class="progress-bar warning"><div class="fill" style="width:72%"></div></div></div>
+        <div><div class="flex flex-between mb-2"><span>Unit economics</span><strong>65</strong></div><div class="progress-bar warning"><div class="fill" style="width:65%"></div></div></div>
+      </div>
+    </section>
+
+    <div class="grid-card" style="margin-bottom:0;">
+      <div class="grid-card-header"><div class="title">Alerts &amp; issues</div></div>
+      <table class="data-table">
+        <tbody>
+          <tr><td><span class="status-badge danger">Critical</span></td><td>ML Platform budget breached (+6.7%)</td><td class="text-sm text-muted">Today</td></tr>
+          <tr><td><span class="status-badge warning">Warning</span></td><td>Tagging coverage below target (87% vs 90%)</td><td class="text-sm text-muted">3 days</td></tr>
+          <tr><td><span class="status-badge warning">Warning</span></td><td>Jira integration degraded (last sync 4hr ago)</td><td class="text-sm text-muted">4h ago</td></tr>
+          <tr><td><span class="status-badge info">Info</span></td><td>3 new AWS accounts detected, governance not applied</td><td class="text-sm text-muted">2 days</td></tr>
+          <tr><td><span class="status-badge info">Info</span></td><td>Forecast variance trending up (3.8% last 30d)</td><td class="text-sm text-muted">Today</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+<script src="assets/shell.js"></script>
+</body></html>

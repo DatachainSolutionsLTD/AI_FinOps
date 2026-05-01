@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anomalies — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="anomalies">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Understand</li><li class="breadcrumb-item active">Anomalies</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Anomalies</h1>
+      <p class="page-subtitle">ML-detected cost anomalies across all providers, services, and dimensions</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export</button><button class="btn secondary">⚙ Tune detector</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-warning">
+          <div class="stat-label">Active anomalies</div>
+          <div class="stat-value">7</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Last 30d detected</div>
+          <div class="stat-value">34</div>
+          
+        </div><div class="stat-cell status-danger">
+          <div class="stat-label">Impact (active)</div>
+          <div class="stat-value">82K<span class="unit">AED</span></div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Resolved</div>
+          <div class="stat-value">27</div>
+          <div class="stat-sub">avg MTTR 4.1h</div>
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">False-positive rate</div>
+          <div class="stat-value">6.2<span class="unit">%</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search anomaly ID, resource, or service..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Severity<span class="filter-count">1</span></button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Provider</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Service</button></div>
+</div>
+<div class="active-chips" role="group" aria-label="Active filters"><span class="active-chip">Severity: High <span class="x">×</span></span></div><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Anomalies</div>
+    <div class="shell-count">7 anomalies</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>ID</th><th>Resource / service</th><th>Provider</th><th>Detected</th><th>Δ vs baseline</th><th>Impact</th><th>Severity</th><th>Status</th></tr></thead><tbody><tr><td>ANM-2026-0342</td><td>NAT Gateway — us-east-1</td><td>AWS</td><td>Apr 10 14:22</td><td>+182%</td><td>AED 14,200</td><td><span class="status-badge danger">High</span></td><td><span class="status-badge warning">Investigating</span></td></tr><tr><td>ANM-2026-0341</td><td>EKS prod-01 node count</td><td>AWS</td><td>Apr 10 08:14</td><td>+41%</td><td>AED 8,600</td><td><span class="status-badge warning">Med</span></td><td><span class="status-badge warning">Investigating</span></td></tr><tr><td>ANM-2026-0340</td><td>Azure SQL DTU uaenorth</td><td>Azure</td><td>Apr 09 22:01</td><td>+24%</td><td>AED 5,400</td><td><span class="status-badge warning">Med</span></td><td><span class="status-badge info">Monitoring</span></td></tr><tr><td>ANM-2026-0339</td><td>S3 request cost (jp2 bucket)</td><td>AWS</td><td>Apr 09 16:48</td><td>+412%</td><td>AED 6,800</td><td><span class="status-badge danger">High</span></td><td><span class="status-badge warning">Investigating</span></td></tr><tr><td>ANM-2026-0338</td><td>GPU p4d.24xl dev hours</td><td>AWS</td><td>Apr 09 09:30</td><td>+86%</td><td>AED 18,400</td><td><span class="status-badge danger">High</span></td><td><span class="status-badge success">Resolved</span></td></tr><tr><td>ANM-2026-0337</td><td>BigQuery query cost</td><td>GCP</td><td>Apr 08 14:12</td><td>+38%</td><td>AED 4,200</td><td><span class="status-badge info">Low</span></td><td><span class="status-badge neutral">Auto-closed</span></td></tr><tr><td>ANM-2026-0336</td><td>Azure Load Balancer outbound</td><td>Azure</td><td>Apr 08 10:05</td><td>+52%</td><td>AED 3,800</td><td><span class="status-badge warning">Med</span></td><td><span class="status-badge info">Acknowledged</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

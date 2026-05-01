@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ingestion Status — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="ingestion-status">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Understand</li><li class="breadcrumb-item active">Ingestion Status</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Ingestion Status</h1>
+      <p class="page-subtitle">Billing data pipelines from all providers — freshness, errors, replay</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">↻ Replay failed</button><button class="btn primary">+ New connector</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-success">
+          <div class="stat-label">Healthy pipelines</div>
+          <div class="stat-value">9 / 10</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Avg lag</div>
+          <div class="stat-value">4.2<span class="unit">min</span></div>
+          
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Failed files 24h</div>
+          <div class="stat-value">2</div>
+          <div class="stat-sub">auto-replayed</div>
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Records ingested 24h</div>
+          <div class="stat-value">42.8M</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Storage used</div>
+          <div class="stat-value">2.4<span class="unit">TB</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search connector or source..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Provider</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Cadence</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Connectors</div>
+    <div class="shell-count">10 connectors</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Connector</th><th>Provider</th><th>Source ID</th><th>Cadence</th><th>Last run</th><th>Records 24h</th><th>Status</th></tr></thead><tbody><tr><td>AWS CUR 2.0 — main payer</td><td>AWS</td><td>524809***</td><td>Daily 05:00 UTC</td><td>4 hrs ago</td><td>12.4M</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>AWS CUR 2.0 — secondary payer</td><td>AWS</td><td>918472***</td><td>Daily 05:00 UTC</td><td>4 hrs ago</td><td>3.8M</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Azure EA — enrollment 12847</td><td>Azure</td><td>EA-12847</td><td>Daily 04:00 UTC</td><td>5 hrs ago</td><td>8.2M</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Azure MCA — billing profile</td><td>Azure</td><td>MCA-0088</td><td>Daily 04:00 UTC</td><td>5 hrs ago</td><td>2.1M</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>GCP Billing export</td><td>GCP</td><td>billing-01</td><td>Daily 06:00 UTC</td><td>6 hrs ago (stale 2h)</td><td>1.4M</td><td><span class="status-badge warning">Degraded</span></td></tr><tr><td>OCI Usage API</td><td>OCI</td><td>tenancy-emt</td><td>Daily 07:00 UTC</td><td>3 hrs ago</td><td>412K</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>K8s usage events</td><td>Custom</td><td>prometheus</td><td>Streaming</td><td>12s ago</td><td>14.2M</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>CloudHealth import</td><td>AWS+Azure</td><td>CH-001</td><td>Daily 08:00 UTC</td><td>2 hrs ago</td><td>180K</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Datadog cost export</td><td>Custom</td><td>DD-account</td><td>Daily 09:00 UTC</td><td>1 hr ago</td><td>n/a</td><td><span class="status-badge success">Healthy</span></td></tr><tr><td>Snowflake usage export</td><td>SaaS</td><td>SF-emarat</td><td>Hourly</td><td>8 min ago</td><td>240K</td><td><span class="status-badge success">Healthy</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

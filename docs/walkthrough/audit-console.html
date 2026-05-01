@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit Console — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="audit-console">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Compliance</li><li class="breadcrumb-item active">Audit Console</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Audit Console</h1>
+      <p class="page-subtitle">Immutable log of all platform actions across tenants</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export (signed)</button><button class="btn secondary">📦 Archive</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-neutral">
+          <div class="stat-label">Events (24h)</div>
+          <div class="stat-value">24,812</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Total retained</div>
+          <div class="stat-value">4.2B</div>
+          <div class="stat-sub">7-yr retention</div>
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Integrity checks</div>
+          <div class="stat-value">100%</div>
+          <div class="stat-sub">Merkle-verified</div>
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Export requests (7d)</div>
+          <div class="stat-value">2</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Storage</div>
+          <div class="stat-value">184<span class="unit">GB</span></div>
+          
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search by user, action, or trace ID..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Actor type<span class="filter-count">1</span></button><button class="filter-btn" type="button"><span class="icon">⚲</span>Action</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Tenant</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Time</button></div>
+</div>
+<div class="active-chips" role="group" aria-label="Active filters"><span class="active-chip">Actor: Agent <span class="x">×</span></span></div><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Events (24h)</div>
+    <div class="shell-count">24812 events (24h)</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Timestamp (UTC)</th><th>Actor type</th><th>Actor</th><th>Action</th><th>Target</th><th>Tenant</th><th>Trace</th></tr></thead><tbody><tr><td>Apr 14 14:32:18</td><td>Agent</td><td>Anomaly Detection</td><td>score_event</td><td>anomaly-batch-8af3</td><td>T-002</td><td>tr-8af32c1</td></tr><tr><td>Apr 14 14:31:52</td><td>Agent</td><td>Workload Optimizer</td><td>refresh_recommendations</td><td>rec_set-R-4811</td><td>T-002</td><td>tr-8af32b2</td></tr><tr><td>Apr 14 14:30:44</td><td>User</td><td>Fatima Saleh</td><td>approve_recommendation</td><td>REC-8412</td><td>T-002</td><td>tr-8af32a8</td></tr><tr><td>Apr 14 14:30:08</td><td>Agent</td><td>Rate Optimizer</td><td>propose_savings_plan</td><td>SP-3yr-AED2.1M</td><td>T-002</td><td>tr-8af3295</td></tr><tr><td>Apr 14 14:28:48</td><td>Agent</td><td>Budget Guardian</td><td>evaluate_budgets</td><td>budget_set-12</td><td>T-002</td><td>tr-8af3275</td></tr><tr><td>Apr 14 14:27:19</td><td>User</td><td>Noora Al Marri</td><td>update_policy</td><td>POL-TAG-01</td><td>T-002</td><td>tr-8af326d</td></tr><tr><td>Apr 14 14:26:31</td><td>Agent</td><td>Forecasting</td><td>retrain_model</td><td>prophet-ensemble-v12</td><td>T-002</td><td>tr-8af3254</td></tr><tr><td>Apr 14 14:22:47</td><td>System</td><td>platform-core</td><td>persist_anomaly</td><td>ANM-2026-0342</td><td>T-002</td><td>tr-8af322a</td></tr><tr><td>Apr 14 14:18:22</td><td>User</td><td>Omar Tariq</td><td>login</td><td>—</td><td>T-002</td><td>tr-8af31f8</td></tr><tr><td>Apr 14 14:15:04</td><td>Agent</td><td>Storage Optimizer</td><td>delete_ebs_volume</td><td>vol-0a8c2fe34</td><td>T-002</td><td>tr-8af31dc</td></tr><tr><td>Apr 14 14:12:28</td><td>User</td><td>Yusuf Khan</td><td>apply_recommendation</td><td>REC-8402</td><td>T-002</td><td>tr-8af31c8</td></tr><tr><td>Apr 14 14:08:41</td><td>Agent</td><td>Ingestion Agent</td><td>ingest_cur_manifest</td><td>manifest-20260414</td><td>T-002</td><td>tr-8af31aa</td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

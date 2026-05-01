@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinOps Platform — Walkthrough Index</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+<style>
+.hero {
+  background: linear-gradient(145deg, #1F3132 0%, #3E6264 55%, #423EAF 100%);
+  color: #fff;
+  padding: 48px 56px 56px;
+  border-radius: 0 0 24px 24px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::after {
+  content:''; position:absolute; inset:0;
+  background: radial-gradient(ellipse at 85% 30%, rgba(220,185,143,0.15), transparent 50%);
+  pointer-events: none;
+}
+.hero .eyebrow { font-size: 12px; letter-spacing: 2px; opacity: 0.75; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+.hero h1 { color:#fff; font-size: 42px; letter-spacing: -0.02em; max-width: 720px; line-height: 1.1; }
+.hero p  { opacity: 0.88; max-width: 640px; font-size: 16px; margin-top: 14px; line-height: 1.6; }
+.hero .chips { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+.hero .chip {
+  background: rgba(255,255,255,0.12); backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.18);
+  padding: 6px 12px; border-radius: 20px; font-size: 12px;
+}
+.landing-wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px 64px; }
+.persona-grid {
+  display: grid; gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-top: -36px; position: relative; z-index: 2;
+  margin-bottom: 48px;
+}
+.persona-card {
+  background: #fff;
+  border: 1px solid var(--finops-border-default);
+  border-radius: var(--finops-radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--finops-shadow-md);
+  transition: transform 200ms, box-shadow 200ms;
+  cursor: pointer;
+  display: block;
+  text-decoration: none; color: inherit;
+}
+.persona-card:hover { transform: translateY(-2px); box-shadow: var(--finops-shadow-lg); text-decoration: none; }
+.persona-card .tag {
+  display: inline-block; padding: 3px 10px; border-radius: 12px;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.5px;
+  text-transform: uppercase; margin-bottom: 12px;
+}
+.persona-card h3 { font-size: 17px; margin-bottom: 6px; }
+.persona-card p  { font-size: 13px; color: var(--finops-text-tertiary); margin-bottom: 14px; line-height: 1.5; }
+.persona-card .start {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 13px; font-weight: 600; color: var(--finops-brand-primary);
+}
+
+.section-block { margin-bottom: 44px; }
+.section-block h2 {
+  font-size: 14px; text-transform: uppercase; letter-spacing: 1.2px;
+  color: var(--finops-text-tertiary); font-weight: 600;
+  border-bottom: 1px solid var(--finops-border-default);
+  padding-bottom: 10px; margin-bottom: 18px;
+}
+.screen-grid {
+  display: grid; gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+.screen-link {
+  padding: 12px 14px;
+  border: 1px solid var(--finops-border-default);
+  border-radius: var(--finops-radius-md);
+  background: #fff;
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; color: var(--finops-text-primary);
+  font-size: 13px;
+  transition: background 150ms, border-color 150ms;
+}
+.screen-link:hover {
+  background: var(--finops-bg-subtle);
+  border-color: var(--finops-brand-primary);
+  text-decoration: none;
+}
+.screen-link .ic {
+  width: 30px; height: 30px; border-radius: 8px;
+  background: var(--finops-brand-primary-subtle);
+  color: var(--finops-brand-primary-dark);
+  display: grid; place-items: center; font-size: 14px; flex-shrink: 0;
+}
+.screen-link .num { font-size: 11px; color: var(--finops-text-tertiary); font-family: var(--finops-font-mono); margin-left: auto; }
+.screen-link .status {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--finops-success); flex-shrink: 0;
+}
+.screen-link .status.draft { background: var(--finops-warning); }
+.screen-link .status.todo  { background: var(--finops-border-strong); }
+
+.stats-row {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+  margin-bottom: 32px;
+}
+.stat {
+  background: #fff; border: 1px solid var(--finops-border-default);
+  border-radius: var(--finops-radius-md); padding: 14px 18px;
+}
+.stat .v { font-size: 22px; font-weight: 700; color: var(--finops-text-primary); }
+.stat .l { font-size: 11px; color: var(--finops-text-tertiary); text-transform: uppercase; letter-spacing: 0.5px; margin-top: 2px;}
+
+.cta-bar {
+  margin-top: 36px;
+  padding: 20px 24px;
+  background: var(--finops-bg-accent);
+  border: 1px solid var(--finops-brand-tertiary-subtle);
+  border-left: 4px solid var(--finops-brand-tertiary);
+  border-radius: var(--finops-radius-md);
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+.cta-bar h4 { font-size: 15px; }
+.cta-bar p  { font-size: 13px; color: var(--finops-text-secondary); margin-top: 2px; }
+</style>
+</head>
+<body data-no-shell>
+
+<section class="hero">
+  <div class="landing-wrap">
+    <div class="eyebrow">◉ Pre-operational Walkthrough · v1.1</div>
+    <h1>FinOps Platform — Interactive Screen Walkthrough</h1>
+    <p>A click-through preview of all 57 screens across the agentic FinOps platform. Populated with representative data to show what each screen will look like once the system is operational. Figures in AED.</p>
+    <div class="chips">
+      <span class="chip">32 AI Agents</span>
+      <span class="chip">8 User Personas</span>
+      <span class="chip">11 Nav Sections</span>
+      <span class="chip">Multi-tenant</span>
+      <span class="chip">Static · No Backend Required</span>
+    </div>
+  </div>
+</section>
+
+<div class="landing-wrap">
+
+  <div class="persona-grid">
+    <a href="login.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-info-subtle);color:var(--finops-info);">Start here</span>
+      <h3>Full Guided Walkthrough</h3>
+      <p>Begin at the login screen and click through all 57 screens in sequence. Prev/next buttons on every page.</p>
+      <span class="start">Start walkthrough →</span>
+    </a>
+    <a href="dashboard.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-brand-primary-subtle);color:var(--finops-brand-primary-dark);">Tenant Admin</span>
+      <h3>Noora's View</h3>
+      <p>Day-in-the-life for a tenant admin: dashboard, anomalies, approvals, budgets, user management.</p>
+      <span class="start">Enter app →</span>
+    </a>
+    <a href="cost-explorer.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-brand-secondary-subtle);color:var(--finops-brand-secondary);">FinOps Analyst</span>
+      <h3>Fatima's View</h3>
+      <p>Deep-dive analysis: cost explorer, allocations, forecasts, benchmarking, unit economics.</p>
+      <span class="start">Enter app →</span>
+    </a>
+    <a href="platform-health.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-brand-tertiary-subtle);color:var(--finops-brand-tertiary);">Platform Admin</span>
+      <h3>Operator View</h3>
+      <p>Platform health, tenant management, agent configuration, metering engine, rate cards.</p>
+      <span class="start">Enter app →</span>
+    </a>
+    <a href="executive.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-success-subtle);color:var(--finops-success);">Executive</span>
+      <h3>Omar's View</h3>
+      <p>Executive summary, spend trends, savings achieved, forecast accuracy, strategic KPIs.</p>
+      <span class="start">Enter app →</span>
+    </a>
+    <a href="audit-console.html" class="persona-card">
+      <span class="tag" style="background:var(--finops-warning-subtle);color:var(--finops-warning);">Auditor</span>
+      <h3>Salma's View</h3>
+      <p>Audit trail, data retention, legal holds, DSR requests, compliance reports.</p>
+      <span class="start">Enter app →</span>
+    </a>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat"><div class="v">57</div><div class="l">Total screens</div></div>
+    <div class="stat"><div class="v">11</div><div class="l">Nav sections</div></div>
+    <div class="stat"><div class="v">32</div><div class="l">AI agents</div></div>
+    <div class="stat"><div class="v">AED 3.24M</div><div class="l">Seeded MTD spend</div></div>
+  </div>
+
+  <div class="section-block">
+    <h2>Authentication &amp; Onboarding</h2>
+    <div class="screen-grid">
+      <a href="login.html" class="screen-link"><span class="ic">◐</span><span>Sign in</span><span class="status"></span><span class="num">A·01</span></a>
+      <a href="mfa.html" class="screen-link"><span class="ic">⚿</span><span>MFA challenge</span><span class="status"></span><span class="num">A·02</span></a>
+      <a href="forgot-password.html" class="screen-link"><span class="ic">?</span><span>Forgot password</span><span class="status"></span><span class="num">A·03</span></a>
+      <a href="onboarding-wizard.html" class="screen-link"><span class="ic">✦</span><span>Onboarding wizard</span><span class="status"></span><span class="num">A·04</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Overview</h2>
+    <div class="screen-grid">
+      <a href="dashboard.html" class="screen-link"><span class="ic">▦</span><span>My Dashboard</span><span class="status"></span><span class="num">O·01</span></a>
+      <a href="executive.html" class="screen-link"><span class="ic">◐</span><span>Executive Summary</span><span class="status"></span><span class="num">O·02</span></a>
+      <a href="tenant-health.html" class="screen-link"><span class="ic">♥</span><span>Tenant Health</span><span class="status"></span><span class="num">O·03</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Understand</h2>
+    <div class="screen-grid">
+      <a href="cost-explorer.html" class="screen-link"><span class="ic">≣</span><span>Cost Explorer</span><span class="status"></span><span class="num">U·01</span></a>
+      <a href="allocations.html" class="screen-link"><span class="ic">⊟</span><span>Allocations</span><span class="status"></span><span class="num">U·02</span></a>
+      <a href="reports.html" class="screen-link"><span class="ic">▤</span><span>Reports</span><span class="status"></span><span class="num">U·03</span></a>
+      <a href="anomalies.html" class="screen-link"><span class="ic">⚠</span><span>Anomalies</span><span class="status"></span><span class="num">U·04</span></a>
+      <a href="ingestion-status.html" class="screen-link"><span class="ic">⇅</span><span>Ingestion Status</span><span class="status"></span><span class="num">U·05</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Quantify</h2>
+    <div class="screen-grid">
+      <a href="forecasts.html" class="screen-link"><span class="ic">⤴</span><span>Forecasts</span><span class="status"></span><span class="num">Q·01</span></a>
+      <a href="budgets.html" class="screen-link"><span class="ic">◰</span><span>Budgets</span><span class="status"></span><span class="num">Q·02</span></a>
+      <a href="benchmarking.html" class="screen-link"><span class="ic">◎</span><span>Benchmarking</span><span class="status"></span><span class="num">Q·03</span></a>
+      <a href="unit-economics.html" class="screen-link"><span class="ic">⊘</span><span>Unit Economics</span><span class="status"></span><span class="num">Q·04</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Optimize</h2>
+    <div class="screen-grid">
+      <a href="recommendations.html" class="screen-link"><span class="ic">✦</span><span>Recommendations Queue</span><span class="status"></span><span class="num">OP·01</span></a>
+      <a href="workload-optimizer.html" class="screen-link"><span class="ic">◇</span><span>Workload Optimizer</span><span class="status"></span><span class="num">OP·02</span></a>
+      <a href="rate-optimizer.html" class="screen-link"><span class="ic">%</span><span>Rate Optimizer</span><span class="status"></span><span class="num">OP·03</span></a>
+      <a href="architecture-advisor.html" class="screen-link"><span class="ic">⌘</span><span>Architecture Advisor</span><span class="status"></span><span class="num">OP·04</span></a>
+      <a href="sustainability.html" class="screen-link"><span class="ic">♻</span><span>Sustainability</span><span class="status"></span><span class="num">OP·05</span></a>
+      <a href="license-saas.html" class="screen-link"><span class="ic">⎙</span><span>License &amp; SaaS</span><span class="status"></span><span class="num">OP·06</span></a>
+      <a href="gpu-optimizer.html" class="screen-link"><span class="ic">▣</span><span>GPU Optimizer</span><span class="status"></span><span class="num">OP·07</span></a>
+      <a href="container-optimizer.html" class="screen-link"><span class="ic">▢</span><span>Container Optimizer</span><span class="status"></span><span class="num">OP·08</span></a>
+      <a href="network-optimizer.html" class="screen-link"><span class="ic">⟷</span><span>Network Optimizer</span><span class="status"></span><span class="num">OP·09</span></a>
+      <a href="storage-optimizer.html" class="screen-link"><span class="ic">⊞</span><span>Storage Optimizer</span><span class="status"></span><span class="num">OP·10</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Manage</h2>
+    <div class="screen-grid">
+      <a href="governance-policies.html" class="screen-link"><span class="ic">⚖</span><span>Governance Policies</span><span class="status"></span><span class="num">M·01</span></a>
+      <a href="policy-violations.html" class="screen-link"><span class="ic">⦻</span><span>Policy Violations</span><span class="status"></span><span class="num">M·02</span></a>
+      <a href="tagging-hygiene.html" class="screen-link"><span class="ic">#</span><span>Tagging Hygiene</span><span class="status"></span><span class="num">M·03</span></a>
+      <a href="chargeback.html" class="screen-link"><span class="ic">◈</span><span>Chargeback</span><span class="status"></span><span class="num">M·04</span></a>
+      <a href="assessment.html" class="screen-link"><span class="ic">✓</span><span>Assessment</span><span class="status"></span><span class="num">M·05</span></a>
+      <a href="education.html" class="screen-link"><span class="ic">❋</span><span>Education Center</span><span class="status"></span><span class="num">M·06</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Coordinate</h2>
+    <div class="screen-grid">
+      <a href="approvals.html" class="screen-link"><span class="ic">⎘</span><span>Approval Queue</span><span class="status"></span><span class="num">C·01</span></a>
+      <a href="agent-activity.html" class="screen-link"><span class="ic">◉</span><span>Agent Activity</span><span class="status"></span><span class="num">C·02</span></a>
+      <a href="conflicts.html" class="screen-link"><span class="ic">⟲</span><span>Conflicts</span><span class="status"></span><span class="num">C·03</span></a>
+      <a href="explanations.html" class="screen-link"><span class="ic">✎</span><span>Explanations</span><span class="status"></span><span class="num">C·04</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Administration — Tenant</h2>
+    <div class="screen-grid">
+      <a href="organization.html" class="screen-link"><span class="ic">⌂</span><span>Organization</span><span class="status"></span><span class="num">T·01</span></a>
+      <a href="users-roles.html" class="screen-link"><span class="ic">◕</span><span>Users &amp; Roles</span><span class="status"></span><span class="num">T·02</span></a>
+      <a href="integrations.html" class="screen-link"><span class="ic">⇆</span><span>Integrations</span><span class="status"></span><span class="num">T·03</span></a>
+      <a href="feature-flags.html" class="screen-link"><span class="ic">◌</span><span>Feature Flags</span><span class="status"></span><span class="num">T·04</span></a>
+      <a href="notifications.html" class="screen-link"><span class="ic">▲</span><span>Notifications</span><span class="status"></span><span class="num">T·05</span></a>
+      <a href="billing.html" class="screen-link"><span class="ic">⟡</span><span>Billing</span><span class="status"></span><span class="num">T·06</span></a>
+      <a href="support-center.html" class="screen-link"><span class="ic">?</span><span>Support Center</span><span class="status"></span><span class="num">T·07</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Administration — Platform</h2>
+    <div class="screen-grid">
+      <a href="tenant-list.html" class="screen-link"><span class="ic">⊡</span><span>Tenant Management</span><span class="status"></span><span class="num">P·01</span></a>
+      <a href="platform-users.html" class="screen-link"><span class="ic">◕</span><span>Platform Users</span><span class="status"></span><span class="num">P·02</span></a>
+      <a href="agent-config.html" class="screen-link"><span class="ic">◉</span><span>Agent Configuration</span><span class="status"></span><span class="num">P·03</span></a>
+      <a href="metering-engine.html" class="screen-link"><span class="ic">◴</span><span>Metering Engine</span><span class="status"></span><span class="num">P·04</span></a>
+      <a href="pricing-rate-cards.html" class="screen-link"><span class="ic">₳</span><span>Pricing &amp; Rate Cards</span><span class="status"></span><span class="num">P·05</span></a>
+      <a href="platform-settings.html" class="screen-link"><span class="ic">⚙</span><span>Platform Settings</span><span class="status"></span><span class="num">P·06</span></a>
+      <a href="platform-health.html" class="screen-link"><span class="ic">♥</span><span>Platform Health</span><span class="status"></span><span class="num">P·07</span></a>
+    </div>
+  </div>
+
+  <div class="section-block">
+    <h2>Compliance &amp; Audit</h2>
+    <div class="screen-grid">
+      <a href="audit-console.html" class="screen-link"><span class="ic">⌕</span><span>Audit Console</span><span class="status"></span><span class="num">CA·01</span></a>
+      <a href="retention-policies.html" class="screen-link"><span class="ic">⏳</span><span>Data Retention</span><span class="status"></span><span class="num">CA·02</span></a>
+      <a href="legal-holds.html" class="screen-link"><span class="ic">⛨</span><span>Legal Holds</span><span class="status"></span><span class="num">CA·03</span></a>
+      <a href="dsr-requests.html" class="screen-link"><span class="ic">⇄</span><span>DSR Requests</span><span class="status"></span><span class="num">CA·04</span></a>
+      <a href="compliance-reports.html" class="screen-link"><span class="ic">◊</span><span>Compliance Reports</span><span class="status"></span><span class="num">CA·05</span></a>
+    </div>
+  </div>
+
+  <div class="cta-bar">
+    <div>
+      <h4>Walking through the whole thing?</h4>
+      <p>Use the prev/next buttons at the bottom of each screen, or click any tile above to jump directly.</p>
+    </div>
+    <a href="login.html" class="btn btn-primary">Start at sign-in →</a>
+  </div>
+
+</div>
+
+</body>
+</html>

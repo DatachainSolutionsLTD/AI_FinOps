@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Explanation — REC-8412 — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="explanations">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Coordinate</li><li class="breadcrumb-item"><a href="explanations.html">Explainability</a><span class="sep">›</span></li><li class="breadcrumb-item active">REC-8412</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Explanation — REC-8412</h1>
+      <p class="page-subtitle">Why the Workload Optimizer recommended downsizing prod-api-01</p>
+      <div class="header-meta"><span class="meta-chip info"><span>●</span> Trace tr-8af32b2</span>
+  <span class="meta-chip"><span>●</span> Workload Optimizer A11</span>
+  <span class="meta-text">Generated Apr 14 at 14:31:52 UTC · 87% model confidence</span></div>
+    </div>
+    
+  </div>
+</section><nav class="tab-nav" role="tablist"><button class="tab-btn active" role="tab">Summary</button><button class="tab-btn " role="tab">Signals</button><button class="tab-btn " role="tab">Reasoning chain</button><button class="tab-btn " role="tab">Risk assessment</button><button class="tab-btn " role="tab">Past similar</button><button class="tab-btn " role="tab">Raw trace</button></nav><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">The Workload Optimizer recommends downsizing prod-api-01 from EC2 m6i.4xlarge to m6i.2xlarge based on 14 days of observed CPU utilization. The action would reduce monthly spend by AED 14,200 with an assessed 3% risk of performance regression.</p>
+    <ul class="narrative-highlights"><li>Average CPU utilization over observation window: 18%</li><li>p99 CPU under peak traffic: 42% (target instance: would be 84% — within 90% safe ceiling)</li><li>3 similar past rightsizings on same application tier completed without regression</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Workload Optimizer Agent</span> · <span class="generated-at">8 min ago</span>
+    </div>
+  </div>
+</section><h2 class="section-heading">Key signals (observed)</h2><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Signals</div>
+    <div class="shell-count">7 signals</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Signal</th><th>Value</th><th>Magnitude</th><th>Assessment</th><th>Target threshold</th></tr></thead><tbody><tr><td>CPU avg (14d)</td><td>18%</td><td>Low</td><td>Safe</td><td>Target p50 ≤ 60%</td></tr><tr><td>CPU p99 (14d)</td><td>42%</td><td>Moderate</td><td>Safe</td><td>Target p99 ≤ 80%</td></tr><tr><td>Memory avg (14d)</td><td>48%</td><td>Mid</td><td>Safe</td><td>Target p50 ≤ 70%</td></tr><tr><td>Memory p99 (14d)</td><td>71%</td><td>Mid-high</td><td>Watch</td><td>Target p99 ≤ 85%</td></tr><tr><td>Network MB/s p99</td><td>41</td><td>Low</td><td>Safe</td><td>Instance limit 12500</td></tr><tr><td>Disk IOPS p99</td><td>2,400</td><td>Low</td><td>Safe</td><td>Instance limit 16000</td></tr><tr><td>Traffic seasonality</td><td>Weekday peaks 10–14 UTC</td><td>Known</td><td>Priced into p99</td><td>—</td></tr></tbody></table></div>
+</div><h2 class="section-heading">Risk assessment</h2><div class="form-card">
+  <div class="form-grid">
+    <div class="form-field"><label class="field-label">Overall risk score</label><div style="font-size:1.5rem;font-weight:700;color:var(--finops-success);">Low (3%)</div></div>
+    <div class="form-field"><label class="field-label">Blast radius</label><div>prod-api-01 handles 8% of API traffic (sibling instances absorb if needed)</div></div>
+    <div class="form-field"><label class="field-label">Reversibility</label><div>Fully reversible — instance type change is an EC2 stop/start (≈2 min)</div></div>
+    <div class="form-field"><label class="field-label">Rollback plan</label><div>Automated rollback if p99 CPU > 85% for 2 consecutive 5-min windows</div></div>
+  </div>
+</div><div class="sticky-actions">
+  <span></span>
+  <div class="actions">
+    <button class="btn secondary">Reject</button>
+    <button class="btn primary">Approve recommendation</button>
+  </div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

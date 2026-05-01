@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><title>My Dashboard · FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css"><link rel="stylesheet" href="assets/shell.css">
+</head>
+<body data-active="dashboard">
+<main>
+  <header class="page-header with-breadcrumb">
+    <div class="page-header-main">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item current"><span class="breadcrumb-current" aria-current="page">Overview</span></li><li class="breadcrumb-item current"><span class="breadcrumb-current" aria-current="page">My Dashboard</span></li></ol></nav>
+      <div class="page-header-top">
+        <div class="page-header-text">
+          <h1 class="page-title">Good afternoon, Noora</h1>
+          <p class="page-subtitle">Here's what your agents have been working on since your last visit (2 hours ago).</p>
+        </div>
+        <div class="page-header-actions"><button class="btn btn-outline">Customize</button> <button class="btn btn-primary">+ Quick action</button></div>
+      </div>
+      
+    </div>
+  </header>
+
+  
+  
+  <aside class="narrative-block" role="note">
+    <div class="narrative-icon">✦</div>
+    <div class="narrative-content">
+      <div class="narrative-attribution">
+        <span class="sparkle">✦</span>
+        <span>A29 Explainability · Agent Summary</span>
+        <span class="attribution-time">· Updated 12 min ago</span>
+      </div>
+      <div class="narrative-text">Agents processed <strong>AED 184,200 in line items</strong>, flagged <strong>7 anomalies</strong> (2 critical), generated <strong>5 new savings recommendations</strong> worth AED 492,400/yr, and recomputed chargebacks for all 6 business units. <strong>5 items need your approval</strong> — largest is a AED 312k RI commitment.</div>
+    </div>
+  </aside>
+
+  <section class="kpi-row" aria-label="Key metrics">
+    
+    <article class="kpi-card status-neutral">
+      <div class="kpi-label">MTD Spend</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">AED 3.24M</div>
+        
+        <div class="kpi-delta bad"><span class="arrow">▼</span>4.2% MoM</div>
+      </div>
+      <div class="kpi-footer-label">vs AED 3.11M last month same-day</div>
+    </article>
+    
+    <article class="kpi-card status-warning">
+      <div class="kpi-label">Forecast EOM</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">AED 4.18M</div>
+        
+        <div class="kpi-delta bad"><span class="arrow">▼</span>4.5% over budget</div>
+      </div>
+      <div class="kpi-footer-label">vs AED 4.00M budget</div>
+    </article>
+    
+    <article class="kpi-card status-success">
+      <div class="kpi-label">YTD Savings</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">AED 1.64M</div>
+        
+        <div class="kpi-delta good"><span class="arrow">▲</span>128% of target</div>
+      </div>
+      <div class="kpi-footer-label">AED 492k this month</div>
+    </article>
+    
+    <article class="kpi-card status-danger">
+      <div class="kpi-label">Anomalies · Open</div>
+      <div class="kpi-value-row">
+        <div class="kpi-value">7</div>
+        
+        <div class="kpi-delta bad"><span class="arrow">▼</span>2 vs prev week</div>
+      </div>
+      <div class="kpi-footer-label">2 critical, 2 high</div>
+    </article>
+  </section>
+
+  <section class="chart-grid asymm-2-1">
+    
+    <section class="chart-card">
+      <header class="ch-header"><h3 class="ch-title">Spend trend — last 12 months</h3><div class="ch-subtitle">Monthly, AED</div></header>
+      <div class="ch-body"><svg viewBox="0 0 720 240" style="width:100%;height:240px;"><defs><linearGradient id="g1" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#3E6264" stop-opacity="0.3"/><stop offset="100%" stop-color="#3E6264" stop-opacity="0.02"/></linearGradient></defs><g stroke="#F2F2F2" stroke-width="1"><line x1="40" y1="40" x2="710" y2="40"/><line x1="40" y1="90" x2="710" y2="90"/><line x1="40" y1="140" x2="710" y2="140"/><line x1="40" y1="190" x2="710" y2="190"/></g><g font-family="IBM Plex Sans Condensed" font-size="10" fill="#808080"><text x="8" y="44">4.0M</text><text x="8" y="94">3.5M</text><text x="8" y="144">3.0M</text><text x="8" y="194">2.5M</text></g><path d="M 60 168 L 120 159 L 180 142 L 240 148 L 300 132 L 360 121 L 420 110 L 480 100 L 540 89 L 600 96 L 660 77 L 700 124" fill="none" stroke="#3E6264" stroke-width="2.5"/><path d="M 60 168 L 120 159 L 180 142 L 240 148 L 300 132 L 360 121 L 420 110 L 480 100 L 540 89 L 600 96 L 660 77 L 700 124 L 700 200 L 60 200 Z" fill="url(#g1)"/><g fill="#3E6264"><circle cx="60" cy="168" r="3"/><circle cx="180" cy="142" r="3"/><circle cx="300" cy="132" r="3"/><circle cx="420" cy="110" r="3"/><circle cx="540" cy="89" r="3"/><circle cx="660" cy="77" r="3"/></g><circle cx="700" cy="124" r="4" fill="#fff" stroke="#C78E49" stroke-width="2"/><g font-family="IBM Plex Sans Condensed" font-size="10" fill="#808080" text-anchor="middle"><text x="60" y="220">May 25</text><text x="300" y="220">Sep</text><text x="540" y="220">Jan 26</text><text x="700" y="220">Apr MTD</text></g></svg></div>
+    </section>
+
+    <section class="chart-card">
+      <header class="ch-header"><h3 class="ch-title">Budget health</h3></header>
+      <div class="ch-body">
+        <div class="mb-4"><div class="flex flex-between mb-2"><span style="font-size:13px;font-weight:600;">Engineering — Prod</span><span class="text-sm text-muted">1.62M / 1.80M</span></div><div class="progress-bar warning"><div class="fill" style="width:90%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span style="font-size:13px;font-weight:600;">Data &amp; Analytics</span><span class="text-sm text-muted">682k / 720k</span></div><div class="progress-bar warning"><div class="fill" style="width:94%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span style="font-size:13px;font-weight:600;">ML Platform</span><span class="text-sm text-danger">512k / 480k · breach</span></div><div class="progress-bar danger"><div class="fill" style="width:100%"></div></div></div>
+        <div class="mb-4"><div class="flex flex-between mb-2"><span style="font-size:13px;font-weight:600;">Security &amp; Logging</span><span class="text-sm text-muted">142k / 180k</span></div><div class="progress-bar success"><div class="fill" style="width:79%"></div></div></div>
+        <a href="budgets.html" class="btn btn-outline btn-sm" style="width:100%;justify-content:center;">View all budgets →</a>
+      </div>
+    </section>
+  </section>
+
+  <div class="section-heading">Needs your attention</div>
+
+  <section class="chart-grid">
+    <div class="grid-card">
+      <div class="grid-card-header">
+        <div><div class="title">Pending approvals · 5</div></div>
+        <a href="approvals.html" class="text-sm">View all →</a>
+      </div>
+      <table class="data-table">
+        <tbody>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">APR-118 · Purchase 24× m5.4xlarge RIs</span><span class="tenant-meta">Rate Optimizer · 2h ago</span></div></td><td class="num"><strong>AED 312,000</strong></td><td><span class="status-badge danger">High</span></td></tr>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">APR-117 · Raise ML Platform budget +30%</span><span class="tenant-meta">Dr. Hassan Ali · 5h ago</span></div></td><td class="num">AED 144,000</td><td><span class="status-badge warning">Medium</span></td></tr>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">APR-116 · Terminate 3 idle RDS instances</span><span class="tenant-meta">Workload Optimizer · yesterday</span></div></td><td class="num">AED 42,000</td><td><span class="status-badge neutral">Low</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-card">
+      <div class="grid-card-header">
+        <div><div class="title">Top anomalies · today</div></div>
+        <a href="anomalies.html" class="text-sm">View all →</a>
+      </div>
+      <table class="data-table">
+        <tbody>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">ANM-4112 · RDS prod-db-1</span><span class="tenant-meta">Unusual 184% spike</span></div></td><td class="num text-danger"><strong>+AED 62,400</strong></td><td><span class="status-badge danger">Critical</span></td></tr>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">ANM-4071 · SageMaker ml-train</span><span class="tenant-meta">156% above baseline</span></div></td><td class="num text-danger"><strong>+AED 48,900</strong></td><td><span class="status-badge danger">Critical</span></td></tr>
+          <tr><td><div class="tenant-cell"><span class="tenant-name">ANM-4104 · EC2 prod-app-2</span><span class="tenant-meta">Auto-scaling event</span></div></td><td class="num text-warning"><strong>+AED 28,600</strong></td><td><span class="status-badge warning">High</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</main>
+<script src="assets/shell.js"></script>
+</body></html>

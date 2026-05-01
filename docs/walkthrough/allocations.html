@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Allocations — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="allocations">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Understand</li><li class="breadcrumb-item active">Allocations</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Allocations</h1>
+      <p class="page-subtitle">Rule-driven cost allocation to business units, teams, and cost centres</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export CSV</button><button class="btn primary">+ New rule</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-success">
+          <div class="stat-label">Allocation coverage</div>
+          <div class="stat-value">93.8<span class="unit">%</span></div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Allocated spend</div>
+          <div class="stat-value">3.04M<span class="unit">AED</span></div>
+          
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Unallocated</div>
+          <div class="stat-value">200K<span class="unit">AED</span></div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Active rules</div>
+          <div class="stat-value">28</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Run status</div>
+          <div class="stat-value">Healthy</div>
+          <div class="stat-sub">Last run 6 min ago</div>
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search rules by name, target BU, or tag..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Type</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Status<span class="filter-count">2</span></button><button class="filter-btn" type="button"><span class="icon">⚲</span>Owner</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Source</button></div>
+</div>
+<div class="active-chips" role="group" aria-label="Active filters"><span class="active-chip">Active <span class="x">×</span></span><span class="active-chip">Enabled <span class="x">×</span></span></div><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Rules</div>
+    <div class="shell-count">28 rules</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Rule name</th><th>Type</th><th>Target BU</th><th>Allocated</th><th>Match rate</th><th>Owner</th><th>Status</th></tr></thead><tbody><tr><td>Fleet Ops — by tag cost_center=FLT-*</td><td>Tag match</td><td>Fleet Operations</td><td>AED 982K</td><td>99.1%</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>E-commerce — by account 524809***</td><td>Account</td><td>E-commerce</td><td>AED 628K</td><td>100%</td><td>Yusuf Khan</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Warehousing — by tag bu=warehouse</td><td>Tag match</td><td>Warehousing</td><td>AED 504K</td><td>97.2%</td><td>Fatima Saleh</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Data platform — by project=data-*</td><td>Tag match</td><td>Data Platform</td><td>AED 412K</td><td>94.8%</td><td>Dr. Hassan Ali</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Shared platform — split 40/30/20/10</td><td>Split rule</td><td>Multiple</td><td>AED 124K</td><td>100%</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>DR/Backup — fixed to Platform BU</td><td>Fixed</td><td>IT / Shared</td><td>AED 40K</td><td>100%</td><td>Noora Al Marri</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Customer portal — by app=portal</td><td>Tag match</td><td>Customer Portal</td><td>AED 284K</td><td>98.6%</td><td>Yusuf Khan</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Finance systems — RG match</td><td>RG prefix</td><td>Finance Systems</td><td>AED 108K</td><td>100%</td><td>Fatima Saleh</td><td><span class="status-badge success">Active</span></td></tr><tr><td>Legacy EC2 — on-demand</td><td>Catch-all</td><td>IT / Shared</td><td>AED 18K</td><td>—</td><td>System</td><td><span class="status-badge neutral">Inactive</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

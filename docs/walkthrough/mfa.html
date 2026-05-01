@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Verify identity · FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+<style>
+.otp-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 20px 0; }
+.otp-box {
+  height: 52px; text-align: center; font-size: 22px; font-weight: 600;
+  border: 1.5px solid var(--finops-border-default);
+  border-radius: var(--finops-radius-md);
+  background: var(--finops-bg-subtle);
+  font-family: var(--finops-font-mono);
+}
+.otp-box.filled { background: #fff; border-color: var(--finops-brand-primary); color: var(--finops-brand-primary-dark); }
+</style>
+</head>
+<body data-no-shell>
+
+<div class="demo-banner">◉ DEMO WALKTHROUGH — <a href="index.html">Back to walkthrough index →</a></div>
+
+<div class="auth-page">
+  <div class="auth-brand">
+    <div><div class="logo-row"><div class="logo">F</div> FinOps Platform</div></div>
+    <div>
+      <h1>One more step to keep your account secure.</h1>
+      <p>Multi-factor authentication is enforced for all Tenant Admin accounts per your organization's security policy.</p>
+    </div>
+    <div style="font-size:12px;opacity:0.7">© 2026 FinOps Platform · v1.1</div>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-form">
+      <h2>Enter verification code</h2>
+      <div class="subtitle">We sent a 6-digit code to <strong>••••@emarat.ae</strong> via authenticator app.</div>
+
+      <form onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+        <div class="otp-grid">
+          <input class="otp-box filled" value="4" maxlength="1">
+          <input class="otp-box filled" value="8" maxlength="1">
+          <input class="otp-box filled" value="2" maxlength="1">
+          <input class="otp-box filled" value="9" maxlength="1">
+          <input class="otp-box filled" value="1" maxlength="1">
+          <input class="otp-box" value="" maxlength="1">
+        </div>
+
+        <div class="auth-banner info" style="margin-bottom:20px;">
+          <span>⏱</span>
+          <span>Code expires in <strong>00:48</strong>. <a href="#">Resend code</a></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;">Verify &amp; continue</button>
+      </form>
+
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--finops-border-subtle);font-size:13px;">
+        <div style="color:var(--finops-text-secondary);margin-bottom:10px;font-weight:600;">Trouble receiving the code?</div>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="#">Use a backup code</a>
+          <a href="#">Try a different method (SMS)</a>
+          <a href="#">Contact your administrator</a>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:24px;">
+        <a href="login.html" style="font-size:13px;color:var(--finops-text-tertiary);">← Back to sign in</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

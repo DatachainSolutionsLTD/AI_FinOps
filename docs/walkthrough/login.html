@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sign in · FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head>
+<body data-no-shell>
+
+<div class="demo-banner">◉ DEMO WALKTHROUGH — <a href="index.html">Back to walkthrough index →</a></div>
+
+<div class="auth-page">
+  <div class="auth-brand">
+    <div>
+      <div class="logo-row"><div class="logo">F</div> FinOps Platform</div>
+    </div>
+    <div>
+      <h1>Agentic FinOps, built for multi-cloud.</h1>
+      <p>32 specialised AI agents continuously ingest, normalize, allocate, forecast and optimize your cloud spend. Transparent decisions. Human-in-the-loop control. Currency in AED.</p>
+      <div class="features">
+        <div class="feature"><span class="check">✓</span>Ingest AWS, Azure, GCP, Oracle, SaaS</div>
+        <div class="feature"><span class="check">✓</span>FOCUS-normalized cost data</div>
+        <div class="feature"><span class="check">✓</span>Automated chargeback &amp; showback</div>
+        <div class="feature"><span class="check">✓</span>Explainable recommendations with approval gates</div>
+      </div>
+    </div>
+    <div style="font-size:12px;opacity:0.7">© 2026 FinOps Platform · v1.1</div>
+  </div>
+
+  <div class="auth-form-wrap">
+    <div class="auth-form">
+      <h2>Sign in to your account</h2>
+      <div class="subtitle">Enter your credentials to access the platform.</div>
+
+      <div class="auth-banner info">
+        <span>ⓘ</span>
+        <span>Single sign-on available for your organization. <a href="#">Sign in with Okta →</a></span>
+      </div>
+
+      <form onsubmit="event.preventDefault(); window.location.href='mfa.html';">
+        <div class="form-field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input id="email" class="form-input" type="email" value="noora.almarri@emarat.ae" autocomplete="username">
+        </div>
+        <div class="form-field">
+          <label for="password">Password <span class="req">*</span></label>
+          <input id="password" class="form-input" type="password" value="••••••••••••" autocomplete="current-password">
+        </div>
+        <div class="flex flex-between mb-4">
+          <label style="font-size:13px;display:flex;align-items:center;gap:6px;"><input type="checkbox" checked> Keep me signed in for 30 days</label>
+          <a href="forgot-password.html" style="font-size:13px;">Forgot password?</a>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;font-size:14px;">Sign in</button>
+      </form>
+
+      <div style="text-align:center;margin-top:24px;font-size:13px;color:var(--finops-text-tertiary);">
+        Don't have an account? <a href="#">Contact your administrator</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

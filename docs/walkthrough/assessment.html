@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Assessment — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="assessment">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Manage</li><li class="breadcrumb-item active">Assessment</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Assessment</h1>
+      <p class="page-subtitle">FinOps Foundation Framework maturity self-assessment</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-actions"><button class="btn secondary">⇩ Export PDF</button><button class="btn primary">+ Run new assessment</button></div></div>
+  </div>
+</section><section class="summary-stat-row cols-5" aria-label="Summary"><div class="stat-cell status-info">
+          <div class="stat-label">Current maturity</div>
+          <div class="stat-value">Walk</div>
+          <div class="stat-sub">avg 2.4 / 4</div>
+        </div><div class="stat-cell status-warning">
+          <div class="stat-label">Capabilities crawl</div>
+          <div class="stat-value">4</div>
+          
+        </div><div class="stat-cell status-info">
+          <div class="stat-label">Capabilities walk</div>
+          <div class="stat-value">12</div>
+          
+        </div><div class="stat-cell status-success">
+          <div class="stat-label">Capabilities run</div>
+          <div class="stat-value">8</div>
+          
+        </div><div class="stat-cell status-neutral">
+          <div class="stat-label">Last assessment</div>
+          <div class="stat-value">Mar 18</div>
+          <div class="stat-sub">next: Jun 18</div>
+        </div></section><div class="filter-toolbar" role="toolbar">
+  <div class="searchbar-wrap">
+    <input type="search" class="searchbar" placeholder="Search capabilities..." aria-label="Search">
+  </div>
+  <div class="filter-chips" role="group"><button class="filter-btn" type="button"><span class="icon">⚲</span>Domain</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Maturity</button><button class="filter-btn" type="button"><span class="icon">⚲</span>Owner</button></div>
+</div>
+<div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Capabilities</div>
+    <div class="shell-count">24 capabilities</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Capability</th><th>Domain</th><th>Maturity</th><th>Evidence</th><th>Owner</th><th>Stage</th></tr></thead><tbody><tr><td>Cost allocation</td><td>Understand</td><td>Run</td><td>Rule-driven allocation in place, 93.8% coverage</td><td>Fatima Saleh</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Anomaly detection</td><td>Understand</td><td>Run</td><td>ML-based, <10% FP, 4h MTTR</td><td>Yusuf Khan</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Forecasting</td><td>Quantify</td><td>Run</td><td>Ensemble model at 94% accuracy</td><td>Dr. Hassan Ali</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Unit economics</td><td>Quantify</td><td>Walk</td><td>4 metrics tracked; needs deeper BU coverage</td><td>Fatima Saleh</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Benchmarking</td><td>Quantify</td><td>Walk</td><td>Peer cohort established; industry data limited</td><td>Fatima Saleh</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Workload optimization</td><td>Optimize</td><td>Run</td><td>147 active recs, 96% historical accuracy</td><td>Yusuf Khan</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Rate optimization</td><td>Optimize</td><td>Walk</td><td>Coverage 64% vs 78% peer; SP proposal in review</td><td>Fatima Saleh</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Sustainability</td><td>Optimize</td><td>Walk</td><td>Carbon tracked; green-region migrations in-flight</td><td>Dr. Hassan Ali</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Chargeback / showback</td><td>Manage</td><td>Run</td><td>Monthly cycle, 93.8% allocation, 8 BUs</td><td>Fatima Saleh</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Policy as code</td><td>Manage</td><td>Walk</td><td>12 policies enforced; drift dashboards present</td><td>Salma Yousef</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Tagging hygiene</td><td>Manage</td><td>Run</td><td>87.1% coverage, trending up</td><td>Noora Al Marri</td><td><span class="status-badge success">Run</span></td></tr><tr><td>FinOps culture & education</td><td>Culture</td><td>Crawl</td><td>Ad-hoc; education agent just launched</td><td>Noora Al Marri</td><td><span class="status-badge warning">Crawl</span></td></tr><tr><td>Commitment management</td><td>Optimize</td><td>Walk</td><td>Process defined; automation partial</td><td>Fatima Saleh</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Onboarding new teams</td><td>Culture</td><td>Crawl</td><td>Playbook drafted; not formalized</td><td>Noora Al Marri</td><td><span class="status-badge warning">Crawl</span></td></tr><tr><td>Intersection: Security+FinOps</td><td>Intersect</td><td>Walk</td><td>Joint review of costly secure patterns</td><td>Salma Yousef</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Intersection: SRE+FinOps</td><td>Intersect</td><td>Walk</td><td>SLO-driven rightsize in review</td><td>Yusuf Khan</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Intersection: Sustainability</td><td>Intersect</td><td>Walk</td><td>Scope 2 carbon tied to cost</td><td>Dr. Hassan Ali</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Data mesh maturity</td><td>Data</td><td>Walk</td><td>FOCUS-normalized fact table live</td><td>Dr. Hassan Ali</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Forecast-driven budgets</td><td>Quantify</td><td>Run</td><td>Budgets auto-refresh from forecast</td><td>Fatima Saleh</td><td><span class="status-badge success">Run</span></td></tr><tr><td>DSR / privacy handling</td><td>Compliance</td><td>Run</td><td>Automated DSR pipeline, <30d SLA</td><td>Salma Yousef</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Audit trail completeness</td><td>Compliance</td><td>Run</td><td>All agent actions logged w/ trace</td><td>Salma Yousef</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Cross-cloud consistency</td><td>Data</td><td>Walk</td><td>FOCUS schema applied; Azure+GCP parity in flight</td><td>Dr. Hassan Ali</td><td><span class="status-badge info">Walk</span></td></tr><tr><td>Human-in-the-loop review</td><td>Coordinate</td><td>Run</td><td>34 actions pending, 24h SLA</td><td>Fatima Saleh</td><td><span class="status-badge success">Run</span></td></tr><tr><td>Explainability of agent acts</td><td>Coordinate</td><td>Walk</td><td>Narrative + trace in place; needs UX polish</td><td>Yusuf Khan</td><td><span class="status-badge info">Walk</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>

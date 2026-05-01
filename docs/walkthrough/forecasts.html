@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forecasts — FinOps Platform</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/shell.css">
+</head><body><main class="shell-main" data-active="forecasts">
+<div class="page-container">
+<section class="page-header-main">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li class="breadcrumb-item"><a href="index.html">Home</a><span class="sep">›</span></li><li class="breadcrumb-item active">Quantify</li><li class="breadcrumb-item active">Forecasts</li></ol></nav>
+  <div class="page-header-top">
+    <div class="page-header-text">
+      <h1 class="page-title">Forecasts</h1>
+      <p class="page-subtitle">ML-driven spend projections with 94% backtest accuracy (Prophet ensemble)</p>
+      
+    </div>
+    <div class="page-header-actions"><div class="header-controls">
+    <div class="control-group">
+      <label class="control-label">Granularity</label>
+      <div class="sel">Monthly<span class="caret">▾</span></div>
+    </div>
+    <div class="control-group">
+      <label class="control-label">Scope</label>
+      <div class="sel">All accounts<span class="caret">▾</span></div>
+    </div>
+    <div class="time-range-selector">
+      <button>7D</button><button>30D</button><button class="active">90D</button><button>MTD</button><button>YTD</button>
+    </div></div></div>
+  </div>
+</section><section class="kpi-row" aria-label="Key metrics"><div class="kpi-card status-warning">
+  <div class="kpi-label">Forecast EOM</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">4.18M</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>12.9%</span>
+  </div>
+  
+</div><div class="kpi-card status-warning">
+  <div class="kpi-label">Forecast EOY</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">49.2M</span><span class="kpi-unit">AED</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>18.4%</span>
+  </div>
+  
+</div><div class="kpi-card status-success">
+  <div class="kpi-label">Model accuracy</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">94.2</span><span class="kpi-unit">%</span>
+    <span class="kpi-delta bad"><span class="arrow">↑</span>1.1pp</span>
+  </div>
+  
+</div><div class="kpi-card status-info">
+  <div class="kpi-label">Confidence band</div>
+  <div class="kpi-value-row">
+    <span class="kpi-value">±3.8</span><span class="kpi-unit">%</span>
+    
+  </div>
+  <div class="kpi-sub">P10–P90 interval</div>
+</div></section><section class="narrative-block ">
+  <div class="narrative-icon">✦</div>
+  <div class="narrative-body">
+    <p class="narrative-summary">The ensemble model (Prophet + XGBoost residual correction) predicts end-of-year spend of AED 49.2M, 18.4% above last year's actual. Largest drivers: AI/ML workload growth (+AED 4.2M), UAE data-residency compliance build-out (+AED 1.8M), and retirement of legacy RI commitments (+AED 680K). Recommend locking in 1-year Compute Savings Plan for steady-state baseline.</p>
+    <ul class="narrative-highlights"><li>Next-month (May) forecast: 3.42M AED ± 130K</li><li>Largest forecast driver: AI/ML compute (34% of variance)</li><li>Model retrained Apr 12; MAPE on backtest window: 4.8%</li></ul>
+    <div class="narrative-meta">
+      <span class="agent-name">Forecasting Agent</span> · <span class="generated-at">18 min ago</span>
+    </div>
+  </div>
+</section><div class="chart-card chart-card-full">
+  <div class="ch-header">
+    <div class="ch-title">Actual vs. forecast — 9 month horizon</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 300" width="100%" height="300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Forecast trend">
+      <line x1="40" x2="760" y1="20.0" y2="20.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="82.5" y2="82.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="145.0" y2="145.0" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="207.5" y2="207.5" stroke="var(--finops-border-subtle)" stroke-width="1"/><line x1="40" x2="760" y1="270.0" y2="270.0" stroke="var(--finops-border-subtle)" stroke-width="1"/>
+      <path d="M 40.0,136.88137412775095 L 40.0,136.88137412775095 L 130.0,129.79602791196993 L 220.0,114.65915190552872 L 310.0,96.08695652173913 L 400.0,86.42512077294685 L 490.0,76.22651637144392 L 580.0,67.10144927536231 L 670.0,59.58668813741278 L 760.0,52.60869565217391 L 760.0,270 L 40.0,270 Z" fill="var(--finops-brand-secondary)" fill-opacity="0.16"/>
+      <path d="M 40.0,136.88137412775095 L 40.0,136.88137412775095 L 130.0,129.79602791196993 L 220.0,114.65915190552872 L 310.0,96.08695652173913 L 400.0,86.42512077294685 L 490.0,76.22651637144392 L 580.0,67.10144927536231 L 670.0,59.58668813741278 L 760.0,52.60869565217391" stroke="var(--finops-brand-secondary)" stroke-width="2" fill="none"/>
+      <text x="40.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Jan</text><text x="130.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Feb</text><text x="220.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Mar</text><text x="310.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Apr (act)</text><text x="400.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">May (f)</text><text x="490.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Jun (f)</text><text x="580.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Jul (f)</text><text x="670.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Aug (f)</text><text x="760.0" y="290" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Sep (f)</text>
+    </svg></div>
+</div><section class="chart-grid" aria-label="Charts"><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Forecast by provider (EOY)</div>
+  </div>
+  <div class="ch-body"><div class="donut-wrap">
+      <svg viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Provider forecast"><path d="M 110.0 22.0 A 88.0 88.0 0 1 1 78.14909925793363 192.03365237461412 L 90.25244153991885 160.86086447226077 A 54.56 54.56 0 1 0 110.0 55.44 Z" fill="var(--finops-brand-primary)"/><path d="M 78.14909925793363 192.03365237461412 A 88.0 88.0 0 0 1 46.59409976313073 48.97793993028274 L 70.68834185314105 72.16632275677529 A 54.56 54.56 0 0 0 90.25244153991885 160.86086447226077 Z" fill="var(--finops-brand-secondary)"/><path d="M 46.59409976313073 48.97793993028274 A 88.0 88.0 0 0 1 89.94889121652383 24.314802698755457 L 97.56831255424478 56.875177673228386 A 54.56 54.56 0 0 0 70.68834185314105 72.16632275677529 Z" fill="var(--finops-brand-tertiary)"/><path d="M 89.94889121652383 24.314802698755457 A 88.0 88.0 0 0 1 109.9999999999999 22.0 L 109.99999999999994 55.44 A 54.56 54.56 0 0 0 97.56831255424478 56.875177673228386 Z" fill="#7b8a7e"/></svg>
+      <div class="donut-legend"><div class="legend-item"><span class="dot" style="background:var(--finops-brand-primary)"></span>AWS <span class="val">56%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-secondary)"></span>Azure <span class="val">31%</span></div><div class="legend-item"><span class="dot" style="background:var(--finops-brand-tertiary)"></span>GCP <span class="val">9%</span></div><div class="legend-item"><span class="dot" style="background:#7b8a7e"></span>OCI <span class="val">4%</span></div></div>
+    </div></div>
+</div><div class="chart-card">
+  <div class="ch-header">
+    <div class="ch-title">Forecast accuracy — last 6 months</div>
+  </div>
+  <div class="ch-body"><svg viewBox="0 0 780 260" width="100%" height="260" role="img" aria-label="Accuracy"><rect x="64.0" y="47.745367822417876" width="72.0" height="162.25463217758212" fill="var(--finops-brand-primary)" rx="3"/><text x="100.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Nov</text><rect x="184.0" y="45.828288387451806" width="72.0" height="164.1717116125482" fill="var(--finops-brand-primary)" rx="3"/><text x="220.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Dec</text><rect x="304.00000000000006" y="44.78260869565216" width="72.0" height="165.21739130434784" fill="var(--finops-brand-primary)" rx="3"/><text x="340.00000000000006" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Jan</text><rect x="424.0" y="46.35112823335166" width="72.0" height="163.64887176664834" fill="var(--finops-brand-primary)" rx="3"/><text x="460.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Feb</text><rect x="544.0" y="45.30544854155198" width="72.0" height="164.69455145844802" fill="var(--finops-brand-primary)" rx="3"/><text x="580.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Mar</text><rect x="664.0" y="45.828288387451806" width="72.0" height="164.1717116125482" fill="var(--finops-brand-primary)" rx="3"/><text x="700.0" y="224" text-anchor="middle" font-size="10" fill="var(--finops-text-tertiary)">Apr</text></svg></div>
+</div></section><div class="grid-shell-card">
+  <div class="shell-header">
+    <div class="shell-title">Scenarios</div>
+    <div class="shell-count">4 scenarios</div>
+  </div>
+  <div class="shell-body"><table class="data-table">
+  <thead><tr><th>Scenario</th><th>Description</th><th>EOM</th><th>EOY</th><th>Delta vs base</th></tr></thead><tbody><tr><td>Base case</td><td>Current trajectory, no intervention</td><td>4.18M AED</td><td>49.2M AED</td><td><span class="status-badge info">Active</span></td></tr><tr><td>With Savings Plan</td><td>3yr Compute SP on 60% of EC2</td><td>3.89M AED</td><td>45.1M AED</td><td><span class="status-badge success">−AED 4.1M</span></td></tr><tr><td>Aggressive rightsize</td><td>Apply all AI-recommended actions</td><td>3.74M AED</td><td>43.3M AED</td><td><span class="status-badge success">−AED 5.9M</span></td></tr><tr><td>Growth scenario</td><td>30% workload growth Q3-Q4</td><td>4.18M AED</td><td>56.4M AED</td><td><span class="status-badge warning">+AED 7.2M</span></td></tr></tbody></table></div>
+</div>
+</div></main>
+<script src="assets/shell.js"></script>
+</body></html>
